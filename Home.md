@@ -15,7 +15,7 @@
 ### Mjukvaruarkitektur
 
 ### Iterationer
-* Uppstart
+[Uppstart](https://github.com/rk222ev/Visualisering/wiki/Uppstart)
 * Iteration 1 (Inception)
 * Iteration 2 (Inception)
 * Iteration 3 (Elaboration)
