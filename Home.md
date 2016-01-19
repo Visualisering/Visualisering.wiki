@@ -15,7 +15,7 @@
 ## Mjukvaruarkitektur
 
 ## Iterationer
-* ### Uppstart
+### * Uppstart
 * ### Iteration 1 (Inception)
 * ### Iteration 2 (Inception)
 * ### Iteration 3 (Elaboration)
