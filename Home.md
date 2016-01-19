@@ -30,7 +30,7 @@
 
 ### Ordlista
 
-### Mötesanteckningar
+### [Mötesanteckningar](https://github.com/rk222ev/Visualisering/wiki/M%C3%B6tesanteckningar)
 
 
 
