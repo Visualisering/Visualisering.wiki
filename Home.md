@@ -1,34 +1,34 @@
-# Welcome to the Visualisering wiki!
+## Welcome to the Visualisering wiki!
 
-## Vision
+### Vision
 
-## Projektplan
+### Projektplan
 
-## Kravspecifikation
+### Kravspecifikation
 
-## Testspecifikation
+### Testspecifikation
 
-## Testrapport
+### Testrapport
 
-## Risklista
+### Risklista
 
-## Mjukvaruarkitektur
+### Mjukvaruarkitektur
 
-## Iterationer
-### * Uppstart
-* ### Iteration 1 (Inception)
-* ### Iteration 2 (Inception)
-* ### Iteration 3 (Elaboration)
-* ### Iteration 4 (Elaboration)
-* ### Iteration 5 (Construction)
-* ### Iteration 6 (Construction)
-* ### Iteration 7 (Construction)
-* ### Iteration 7 (Transition)
-* ### Avslut
+### Iterationer
+* Uppstart
+* Iteration 1 (Inception)
+* Iteration 2 (Inception)
+* Iteration 3 (Elaboration)
+* Iteration 4 (Elaboration)
+* Iteration 5 (Construction)
+* Iteration 6 (Construction)
+* Iteration 7 (Construction)
+* Iteration 7 (Transition)
+* Avslut
 
-## Ordlista
+### Ordlista
 
-## Tidrapport (totalt för projektet)
+### Tidrapport (totalt för projektet)
 
 
 
