@@ -10,7 +10,7 @@
 
 ### Testrapport
 
-### Risklista
+### [Risklista](https://github.com/Visualisering/Visualisering/wiki/Risklista)
 
 ### Mjukvaruarkitektur
 
