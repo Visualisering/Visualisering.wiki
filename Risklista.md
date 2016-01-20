@@ -8,7 +8,6 @@
 | 8  | 5 | Konflikter inom gruppen | 2 | 4 |
 | 5  | 1 | Github API koppling | 1 | 5 |
 
----
 
 ## 1. Github API koppling. P5
 
@@ -21,7 +20,6 @@
 Går ej att minska konsekvens, vital del av projektet.
 ### Sannolikhetsstrategi
 Undersöka möjligheterna till att få tillgång till apit.
----
 
 ## 2. Visualisering P 20
 
@@ -42,7 +40,6 @@ Går ej att minska konsekvens, vital del av projektet.
 Genom att tidigt i projektet undersöka ramverk och verktyg för visualisering kan sannolikheten  förminskas.
 
 
----
 ## 3. Otydlig uppgiftsfördelning. P 16
 
 - Sannolikhet 4
@@ -60,7 +57,7 @@ Specificera allas uppgifter så tydligt som möjligt.
 ### Sannolikhetsstrategi
 Se ovan.
 
----
+
 ## 4. Arkitekturell spretighet. P 9
 
 - Sannolikhet 3
@@ -77,7 +74,6 @@ Ett system som inte håller ihop och på så sätt blir instabilt och svårt att
 ### Sannolikhetsstrategi 
 Genom diskussion om arkitektur, agilt arbete och lintning.
 
----
 
 ## 5. Konflikter inom gruppen. P8
  
@@ -94,5 +90,3 @@ Olösta konflikter inom gruppen som leder till att projektmedlemmar inte trivs e
 
 ### Sannolikhetsstrategi
 Genom diskussion
-
---
