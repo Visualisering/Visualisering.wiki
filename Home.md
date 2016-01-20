@@ -2,7 +2,7 @@
 
 ### Vision
 
-###[Projektplan](https://docs.google.com/a/student.lnu.se/document/d/1Zb7ziYxOgFWXNnjc9m2RmTv2k2dEJf1yPuudhdAkJzk/edit?usp=sharing)
+###[Projektplan](https://docs.google.com/a/student.lnu.se/document/d/1Mt-K8h4rF8u2FD7xNguvU3lb_WQDiGgah1tyMO4Toxs/edit?usp=sharing)
 
 ### Kravspecifikation
 
