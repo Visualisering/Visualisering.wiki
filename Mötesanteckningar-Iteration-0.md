@@ -1,5 +1,3 @@
-## Mötesanteckningar Iteration 0
-
 - [ ] Hemläxa att kolla på Arrow eller Flash
 - [ ] Projektplan Johanna och Anna fixar
 - [ ] kravspec Sonny och Johanna C
