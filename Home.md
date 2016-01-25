@@ -27,7 +27,7 @@
 * Avslut
 
 ### Tidrapport (totalt för projektet)
-För tidsrapportering, gå in på respektive iteration, tryck på edit och skriv in din tid för varje uppgift i mallen!
+För tidsrapportering, gå in på respektive iteration, tryck på edit och skriv in din tid för varje uppgift i mallen.
 ### Ordlista
 
 ### [Mötesanteckningar](https://github.com/rk222ev/Visualisering/wiki/M%C3%B6tesanteckningar)
