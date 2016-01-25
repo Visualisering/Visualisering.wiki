@@ -5,7 +5,7 @@
 
 ### Sprint-backlog
 
-|Nr|Uppgift|Eventuellt kravid|Kommentar|Uppgift färdig när:|Ansvarig|
+| Nr | Uppgift | Eventuellt kravid | Kommentar | Uppgift färdig när | Ansvarig |
 --|-------|-----------------|---------|-------------------|--------|
 1|Skriv vision|Vision är godkänd av kund|
 2
@@ -174,7 +174,6 @@ Mattias Wikström
 
 
 Sonny Kjellberg
-
 
 
 
