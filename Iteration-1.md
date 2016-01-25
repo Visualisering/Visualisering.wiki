@@ -17,7 +17,7 @@
 
 
 
-### Tidsrapportering, hur noggrant?
+### Tidsrapportering
 |Uppgift:         |Vision|Bestämma tekniker|Product backlog|Projektplan|Risklista|Tidsrapportering|Möten|
 |-----------------|------|-----------------|---------------|-----------|---------|----------------|-----|
 |Namn             |      |                 |               |           |         |                |     |   
