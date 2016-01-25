@@ -1,3 +1,3 @@
 ## Uppstart
 
-[Mötesanteckningar:] (https://github.com/Visualisering/Visualisering/wiki/Uppstartsmöte-sammanfattning)
+[Mötesanteckningar från uppstartsmöte] (https://github.com/Visualisering/Visualisering/wiki/Uppstartsmöte-sammanfattning)
