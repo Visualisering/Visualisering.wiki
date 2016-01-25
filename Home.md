@@ -14,7 +14,7 @@
 
 ### Mjukvaruarkitektur
 
-### Iterationer
+### Iterationer(https://docs.google.com/document/d/1lQB18Td-bLz51NwTY9Rq08j4X5x2O9IJlObJPZ5C_Yg/edit)
 * [Uppstart](https://github.com/rk222ev/Visualisering/wiki/Uppstart)
 * Iteration 1 (Inception)
 * Iteration 2 (Inception)
@@ -31,6 +31,5 @@
 ### Ordlista
 
 ### [Mötesanteckningar](https://github.com/rk222ev/Visualisering/wiki/M%C3%B6tesanteckningar)
-
 
 
