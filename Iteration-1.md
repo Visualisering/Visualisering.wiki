@@ -7,19 +7,11 @@
 
 | Nr  |  Uppgift | Eventuellt kravid  |  Kommentar |  Uppgift färdig när | Ansvarig|
 |---|---|---|---|---|---|
-|   |   |   |   |   ||
+|1|Skriv vision|Vision är godkänd av kund|  |   |   |   |   ||
 |   |   |   |   |   ||
 |   |   |   |   |   ||
 
 
-| |  |   |  |     | |
-|---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
-| |  |  | || |
---|-------|-----------------|---------|-------------------|--------|
-1|Skriv vision|Vision är godkänd av kund|
 2
 Bestämma tekniker
 
@@ -186,7 +178,6 @@ Mattias Wikström
 
 
 Sonny Kjellberg
-
 
 
 
