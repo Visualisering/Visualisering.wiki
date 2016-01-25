@@ -79,6 +79,7 @@ Genom diskussion om arkitektur, agilt arbete och lintning.
  
 - Sannolikhet 2
 - Konsekvens 4
+
 ### Beskrivning
 Olösta konflikter inom gruppen som leder till att projektmedlemmar inte trivs eller känner sig delaktiga  i arbetet och på så sätt ignorerar arbetsuppgifter.
 
