@@ -20,7 +20,7 @@ Detta är en sammanfattning av punkter. För hela dokumentet se: https://docs.go
 - Vid större tekniska konflikter/olika uppfattning som inte går att lösa: diskutera med handledare. 
 
 ### Punkter att lösa till nästa möte:
-- [ ] Johanna kontaktar handledare, föreslår möte kl 10, 11 eller 15.30 på måndagar. 
-- [X] Johanna fixar ett dokument med överskrifter
-- [X] Möte med kund Onsdag 20/1 kl 9.15 via skype. Alla samlas 9:10 för möjljighet att sitta med under mötet.
-- [ ] Tidsrapporter för första veckans arbete. (Anna kollar på en mall)
+- Johanna kontaktar handledare, föreslår möte kl 10, 11 eller 15.30 på måndagar. 
+- Johanna fixar ett dokument med överskrifter
+- Möte med kund Onsdag 20/1 kl 9.15 via skype. Alla samlas 9:10 för möjljighet att sitta med under mötet.
+- Tidsrapporter för första veckans arbete. (Anna kollar på en mall)
