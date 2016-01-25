@@ -7,7 +7,7 @@
 
 | Nr  |  Uppgift | Eventuellt kravid  |  Kommentar |  Uppgift färdig när | Ansvarig|
 |---|---|---|---|---|---|
-|1|Skriv vision||  |   |   |   | Vision är godkänd av kund  |Alla|
+|1|Skriv vision||   | Vision är godkänd av kund  |Alla|
 |  2 | Bestämma tekniker  | De viktigaste ramverken för front-end och back-end beslutas. Mindre bibliotek kan läggas till under projektets gång  |   | Större viktiga tekniker för front- och back-end är beslutade.|Mattias|
 |3|Product backlog||Ev brainstorming session med allt vi kan komma på?||Anna|
 |4|Dokumentation, projektplan|||Första version av projektplanen godkänd av projektgrupp och kund|Anna och Johanna S|
@@ -17,118 +17,13 @@
 
 
 
-Tidsrapportering, hur noggrant?
-Uppgift
-
-____________
-
-Namn
-
-
-Vision
-Bestämma tekniker
-Product backlog
-Implementation - teknisk storlek och genomförbarhet
-
-
-Dokumentation, projektplan
-Dokumentation - uppdatera risklista
-
-
-Dokumentation - tidsrapportering
-Möten
-Johanna Cornejo
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Anna Iosif
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Robin Karlsson
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Johanna Szepanski
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Mattias Wikström
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Sonny Kjellberg
-
-
-
-
-
-
-
-
-
+### Tidsrapportering, hur noggrant?
+|Uppgift:         |Vision|Bestämma tekniker|Product backlog|Projektplan|Risklista|Tidsrapportering|Möten|
+|-----------------|------|-----------------|---------------|-----------|---------|----------------|-----|
+|Namn             |      |                 |               |           |         |                |     |   
+|Johanna Cornejo  |      |                 |               |           |         |                |     |
+|Anna Iosif       |      |                 |               |           |         |                |     |
+|Robin Karlsson   |      |                 |               |           |         |                |     |
+|Johanna Szepanski|      |                 |               |           |         |                |     |
+|Mattias Wikström |      |                 |               |           |         |                |     |
+|Sonny Kjellberg  |      |                 |               |           |         |                |     |
