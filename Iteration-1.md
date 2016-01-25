@@ -5,7 +5,14 @@
 
 ### Sprint-backlog
 
-| Nr | Uppgift  | Eventuellt kravid  |  Kommentar |   Uppgift färdig när  | Ansvarig |
+| Nr  |  Uppgift | Eventuellt kravid  |  Kommentar |  Uppgift färdig när | Ansvarig|
+|---|---|---|---|---|---|
+|   |   |   |   |   ||
+|   |   |   |   |   ||
+|   |   |   |   |   ||
+
+
+| |  |   |  |     | |
 |---|---|---|---|---|
 |   |   |   |   |   |
 |   |   |   |   |   |
@@ -179,7 +186,6 @@ Mattias Wikström
 
 
 Sonny Kjellberg
-
 
 
 
