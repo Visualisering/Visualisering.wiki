@@ -35,20 +35,15 @@ Lära oss nya tekniker och publicera applikationen på en för oss ny plattform.
 Budget : 500 kr<br>
 Handledarresurs: 1h per vecka.<br>
 Projektmedarbetare resurser, totalt 1080 timmar fördelat på 6 faser:<br>
-Projektfas
-Resurser
-Uppstart
-120 h
-Inception
-240 h
-Elaboration
-240 h
-Construction
-360 h
-Transition
-120 h
-Avslut
-120 h
+
+| Projektfas | Resurser |
+|-----------|----|------|
+|Uppstart |120 h |
+|Inception |240 h |
+|Elaboration |240 h |
+|Construction |360 h |
+|Transition |120 h |
+|Transition |120 h |
 
 
 
