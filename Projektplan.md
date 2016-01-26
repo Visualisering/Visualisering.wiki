@@ -10,7 +10,7 @@ Johanna Szepanski, js223kz@student.lnu.se<br>
 Mattias Wikström, mw222rs@student.lnu.se<br>
 Sonny Kjellberg, sk222sw@student.lnu.se<br>
 
-**Ansvarsfördelning**
+**Ansvarsfördelning**<br>
 * Projektledare(Anna och Robin)
 * Testansvarig (Johanna S)
 * Tekniskt-ansvarig(Mattias)
