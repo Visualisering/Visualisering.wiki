@@ -45,6 +45,42 @@ Projektmedarbetare resurser, totalt 1080 timmar fördelat på 6 faser:<br>
 |Transition |120 h |
 |Transition |120 h |
 
+Verktyg:<br> 
+API från kund där datat består av studenternas användarnamn och plats de befinner sig på. 
+Öppet API från t ex Github och Slack.
+Discord för röstkommunikation.
+Basecamp för projekthantering och textkommunikation.
+Git för versionshantering.
+
+**Tidplan**<br> 
+Tidsplan finns här: (skulle kunna klistra in på slutet istället?)
+https://docs.google.com/spreadsheets/d/1B3mb78qvBtbWP3Z_c9p-Du-8lQpn1VKgfP1tcIbREmk/edit#gid=0
+
+**Tekniker**<br> 
+Frontend: Javascript
+Backend: Javascript, Node
+Bibliotek:
+Ramverk: React, Express
+
+**Kommunikationsplan**<br>
+Internt:<br>
+Dagliga möten kl 10.00 via Discord med alla medarbetare i gruppen där vi diskuterar hur vi ligger till efter gårdagen och hur vi ska fördela arbetet för dagen.
+Varje fredag eftermiddag samlas vi via Discord och går igenom veckans iteration och lägger upp en plan för nästa veckas iteration. Alla i projektgruppen lämnar in sin tidrapport till projektledarna.
+
+Externt:<br>
+Leverans och möte med kund varje fredag kl 9.15.
+Förmedla till andra studenter att det finns ett open source-projekt att bidra till. Möjligtvis som en del av det vi i övrigt ska visa på skärmarna. Johan informerar via skolans kanaler, såsom Slack. Vi vill också informera alla studenter och lärare om vad det är som ska rulla på skärmarna så det inte råder några tvivel om att att vi tagit hänsyn till att känsliga uppgifter inte läcker ut. 
+
+**Arbetsmetoder**<br>
+Applikationen arbetas fram iterativt och genom agila processer. En iteration motsvarar en arbetsvecka. I slutet av varje arbetsvecka sammanställs föregående iteration och nästa iteration fastställs utifrån backlog. Var enskild projektmedarbetare ansvarar för att föra egen tidslogg. Projektledaren ansvarar för att sammaställa tidsloggarna för varje utförd iteration.
+
+Hur fördelar vi arbetet med programmeringen? Daglien, backend/frontend, när en uppgift är klar tilldelas man en annan?
+Vem ansvarar för att “godkänna” commits till github?
+Ska alla ansvara för att testa sina programmeringsdelar och Johanna ansvarar för att sammanställa och kolla att allt är gjort?
+
+
+
+
 
 
 
