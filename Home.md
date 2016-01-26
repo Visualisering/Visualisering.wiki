@@ -1,6 +1,6 @@
 ## Welcome to the Visualisering wiki!
 
-### Vision
+### [Vision] (https://github.com/Visualisering/Visualisering/wiki/Vision)
 
 ###[Projektplan](https://docs.google.com/a/student.lnu.se/document/d/1Mt-K8h4rF8u2FD7xNguvU3lb_WQDiGgah1tyMO4Toxs/edit?usp=sharing)
 
@@ -31,4 +31,3 @@ För tidsrapportering, gå in på respektive iteration, tryck på edit och skriv
 ### Ordlista
 
 ### [Mötesanteckningar](https://github.com/rk222ev/Visualisering/wiki/M%C3%B6tesanteckningar)
-
