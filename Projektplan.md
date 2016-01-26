@@ -10,13 +10,13 @@ Johanna Szepanski, js223kz@student.lnu.se<br>
 Mattias Wikström, mw222rs@student.lnu.se<br>
 Sonny Kjellberg, sk222sw@student.lnu.se<br>
 
-**Ansvarsfördelning**<br>
+**Ansvarsfördelning**
 * Projektledare(Anna och Robin)
 * Testansvarig (Johanna S)
 * Tekniskt-ansvarig(Mattias)
 * Kund/Krav-ansvarig Sonny(campus) och (Johanna C)
 
-**Bakgrund**
+**Bakgrund**<br>
 Data/IT-institutionen flyttar om två till det nya universitetsområdet i Kalmar hamn. Idag bedrivs, i dessa lokaler, utbildningar inom sjöfart och det visuella intrycket måste därför förändras i samband med flytten. Uppdragsgivaren vill att alla som vistas i eller besöker institutionen ska känna den aktivitet, puls, tekniska framåtanda och kreativitet som buzzar överallt i alla lokaler. Som en del i denna strävan kommer ett antal skärmar sättas upp på väggarna. Vårt uppdrag är att skapa innehållet till en eller flera av dessa skärmar. Uppdraget ingår i kursen Webbprojekt 1DV411.
 
 
