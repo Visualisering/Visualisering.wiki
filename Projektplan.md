@@ -1,6 +1,6 @@
 # Projektplan
 
-**Projektets namn:** iVizulizer
+**Projektets namn:** iVizulizer `<br>`
 **Kund:** Johan Leitet, johan.leitet@lnu.se
 **Projektorganisation:**     
 * Johanna Cornejo, jc222fi@student.lnu.se
