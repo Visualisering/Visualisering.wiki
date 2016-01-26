@@ -8,8 +8,13 @@ Användare är i första hand institutionen för datavetenskap vid Linneuniversi
 Intressenter är studenter, personal, besökare och företag i lokalerna där skärmarna finns uppsatta.
 
 Baskraven är:
+
 1. Hämta information från tjänster som skolan använder
+
 2. Man ska kunna välja vilken information som ska användas
+
 3. Man ska kunna välja på vilket sätt informationen ska visualiseras
+
 4. Fungera i helskärmsläge
+
 5. Visuellt snyggt (Ledord: flashigt, iögonfallande)
