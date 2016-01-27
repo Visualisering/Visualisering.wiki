@@ -1,2 +1,2 @@
-| Nr | Kopplat till krav nr | Namn på uppgift | Beskrivning | Prioritet | Ansvar |
-|----|----------------------|-----------------|-------------|-----------|--------|
+| Nr | Kopplat till krav nr | uppgift | Prioritet | Ansvar |Klar när?|
+|----|----------------------|---------|-----------|--------|---------|
