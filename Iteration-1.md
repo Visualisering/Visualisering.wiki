@@ -1,6 +1,14 @@
 # Iterationsplan 1, vecka 4
 ## Mål för iterationen
 
+- Handledarmöte med presentation av förra veckans arbete, iterationsplan och tidsrapporter.
+- Visionen påbörjas
+- Kravspecifikation påbörjas
+- Implementationen påbörjas, fokusera på att undersöka teknisk storlek och genomförbarhet
+- Kontinuerligt arbete med dokumentation (projektplan, risklista, tidsrapporter)
+- Iterationsplan
+
+
 ### Att göra vecka 4
 
 ### Sprint-backlog
