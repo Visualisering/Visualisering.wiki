@@ -22,16 +22,5 @@
 |5|Dokumentation - uppdatera risklista|||Risklistan har gåtts igenom och eventuella nya risker har lagts till|Mattias och Robin||
 |7| Dokumentation - tidsrapportering|||Alla har tidsrapporterat sin tid för veckan|Alla tidsrappoarterar, Anna summerar och kollar upp||
 
-
-
-
 ### Tidsrapportering
-|Uppgift:         |Vision|Bestämma tekniker|Product backlog|Projektplan|Risklista|Tidsrapportering|Möten|
-|-----------------|------|-----------------|---------------|-----------|---------|----------------|-----|
-|Namn             |      |                 |               |           |         |                |     |   
-|Johanna Cornejo  |      |                 |               |           |         |                |     |
-|Anna Iosif       |      |                 |               |           |         |                |     |
-|Robin Karlsson   |      |                 |               |           |         |                |     |
-|Johanna Szepanski|      |                 |               |           |         |                |     |
-|Mattias Wikström |      |                 |               |           |         |                |     |
-|Sonny Kjellberg  |      |                 |               |           |         |                |     |
+Tidsrapporters här!
