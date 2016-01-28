@@ -23,4 +23,4 @@
 |7| Dokumentation - tidsrapportering|||Alla har tidsrapporterat sin tid för veckan|Alla tidsrappoarterar, Anna summerar och kollar upp||
 
 ### Tidsrapportering
-Tidsrapporters här!
+Tidsrapportera här!
