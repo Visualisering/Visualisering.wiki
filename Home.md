@@ -28,8 +28,8 @@
 * Iteration 7 (Transition)
 * Avslut
 
-### Tidrapport (totalt för projektet)
-För tidsrapportering, gå in på respektive iteration, tryck på edit och skriv in din tid för varje uppgift i mallen.
+### [Tidrapport] (https://docs.google.com/spreadsheets/d/1xyYbHxqqhIzyLSaL2UUND38EUP5CPvu2KurOmY77YWQ/edit#gid=0)
+
 ### Ordlista
 
 ### [Mötesanteckningar](https://github.com/rk222ev/Visualisering/wiki/M%C3%B6tesanteckningar)
