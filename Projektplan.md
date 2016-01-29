@@ -84,7 +84,7 @@ Arbetsfördelning och hur projektet framskrider diskuteras vid dagliga morgonmö
 
 Programmeringen fördelas enligt följande<br>
 Backend: Johanna Cornejo, Anna Iosif och Johanna Szepanski<br>
-Frontend: Mattias Wikström, Sonny Kjellberg<br>
+Frontend: Mattias Wikström, Sonny Kjellberg och Anna Iosif<br>
 Flexibel resurs: Robin Karlsson<br>
 
 
