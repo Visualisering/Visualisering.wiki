@@ -23,13 +23,13 @@ Data/IT-institutionen flyttar om två till det nya universitetsområdet i Kalmar
 Alla som stiger ur hissen på våning 4 ska känna att det här är en institution som andas framtid, aktivitet, high-tech och framåtanda. Här finns människor med idéer, som hänger med i nya tekniker och lär ut för näringslivet värdefull kunskap i tiden. Oavsett om det är studenter, lärare, forskare eller representanter från näringslivet ska lokalerna kännas inspirerande, spännande och kokande av aktivitet. Syftet med vårt uppdrag är att visuellt bidra till att förmedla den känslan och visa några axplock av allt det som faktiskt sker bakom alla dessa tangentbordstryckningar och datorskärmar.
 
 **Mål**<br>
-Skapa en applikation som stärker den image institutionen vill förmedla. 
-Bidra till en stimulerande och inspirerande arbetsplats för lärare, studenter, forskare och doktorander.
-Stärka vår erfarenhet av att arbeta som en riktigt projektgrupp.
-Lära oss versionshantering med flera parter inblandade.
-Skapa ett modulbaserat open source-projekt andra kan inspireras av och bidra till.
-genomföra ett projekt vi kan vara stolta över och lägga till våra cv:n.
-Lära oss nya tekniker och publicera applikationen på en för oss ny plattform.
+Skapa en applikation som stärker den image institutionen vill förmedla. <br>
+Bidra till en stimulerande och inspirerande arbetsplats för lärare, studenter, forskare och doktorander.<br>
+Stärka vår erfarenhet av att arbeta som en riktigt projektgrupp.<br>
+Lära oss versionshantering med flera parter inblandade.<br>
+Skapa ett modulbaserat open source-projekt andra kan inspireras av och bidra till.<br>
+genomföra ett projekt vi kan vara stolta över och lägga till våra cv:n.<br>
+Lära oss nya tekniker och publicera applikationen på en för oss ny plattform.<br>
 
 **Resursplan**<br>
 Budget : 500 kr<br>
