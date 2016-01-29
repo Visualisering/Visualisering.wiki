@@ -1,6 +1,6 @@
 # Projektplan
 
-**Projektets namn:** iVizulizer <br>
+**Projektets namn:** iViz <br>
 **Kund:** Johan Leitet, johan.leitet@lnu.se <br>
 **Projektorganisation:**     
 Johanna Cornejo, jc222fi@student.lnu.se<br>
@@ -56,7 +56,7 @@ Git för versionshantering.
 Tidsplan finns här:
 https://docs.google.com/spreadsheets/d/1B3mb78qvBtbWP3Z_c9p-Du-8lQpn1VKgfP1tcIbREmk/edit#gid=0
 
-**Tekniker**<br> 
+**Tekniker** <br> 
 Frontend: Javascript<br> 
 Backend: Javascript, Node<br> 
 Bibliotek:<br> 
@@ -82,7 +82,7 @@ Applikationen byggs genom testdriven utveckling och enskilda projektmedlemmar an
 
 Arbetsfördelning och hur projektet framskrider diskuteras vid dagliga morgonmöten kl 10. Kunden uppdateras med delleveranser fredagar 9.15. Veckosammanställning kl 15.00 fredagar.
 
-Programmeringen fördelas enligt följande
+Programmeringen fördelas enligt följande<br>
 Backend: Johanna Cornejo, Anna Iosif och Johanna Szepanski<br>
 Frontend: Mattias Wikström, Sonny Kjellberg<br>
 Flexibel resurs: Robin Karlsson<br>
