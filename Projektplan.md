@@ -83,9 +83,9 @@ Applikationen byggs genom testdriven utveckling och enskilda projektmedlemmar an
 Arbetsfördelning och hur projektet framskrider diskuteras vid dagliga morgonmöten kl 10. Kunden uppdateras med delleveranser fredagar 9.15. Veckosammanställning kl 15.00 fredagar.
 
 Programmeringen fördelas enligt följande
-Backend: Johanna Cornejo, Anna Iosif och Johanna Szepanski
-Frontend: Mattias Wikström, Sonny Kjellberg
-Flexibel resurs: Robin Karlsson
+Backend: Johanna Cornejo, Anna Iosif och Johanna Szepanski<br>
+Frontend: Mattias Wikström, Sonny Kjellberg<br>
+Flexibel resurs: Robin Karlsson<br>
 
 
 
