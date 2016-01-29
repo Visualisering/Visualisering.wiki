@@ -72,11 +72,20 @@ Leverans och möte med kund varje fredag kl 9.15.
 Förmedla till andra studenter att det finns ett open source-projekt att bidra till. Möjligtvis som en del av det vi i övrigt ska visa på skärmarna. Johan informerar via skolans kanaler, såsom Slack. Vi vill också informera alla studenter och lärare om vad det är som ska rulla på skärmarna så det inte råder några tvivel om att att vi tagit hänsyn till att känsliga uppgifter inte läcker ut. 
 
 **Arbetsmetoder**<br>
-Applikationen arbetas fram iterativt och genom agila processer. En iteration motsvarar en arbetsvecka. I slutet av varje arbetsvecka sammanställs föregående iteration och nästa iteration fastställs utifrån backlog. Var enskild projektmedarbetare ansvarar för att föra egen tidslogg. Projektledaren ansvarar för att sammaställa tidsloggarna för varje utförd iteration.
+Applikationen arbetas fram iterativt och genom agila processer. En iteration motsvarar en arbetsvecka. I slutet av varje arbetsvecka sammanställs föregående iteration och nästa iteration fastställs utifrån backlog. Var enskild projektmedarbetare ansvarar för att föra egen tidslogg. Projektledaren ansvarar för att sammanställa tidsloggarna för varje utförd iteration.
 
-Hur fördelar vi arbetet med programmeringen? Daglien, backend/frontend, när en uppgift är klar tilldelas man en annan?
-Vem ansvarar för att “godkänna” commits till github?
-Ska alla ansvara för att testa sina programmeringsdelar och Johanna ansvarar för att sammanställa och kolla att allt är gjort?
+Backlog förs som Github issues och utgår från projektkraven. Alla medlemmar i projektet har rättighet och skyldighet att lägga till uppgifter. Uppgifter i backloggen ska märkas med typ av uppgift och status. När en uppgift är genomförd ansvarar respektive projektmedlem för att stänga uppgiften. 
+
+[Versionshantering sker genom Github och enligt följande mönster.](https://public.3.basecamp.com/p/qTqb7P4z9D5Cx4ELWs6MN3DS)
+
+Applikationen byggs genom testdriven utveckling och enskilda projektmedlemmar ansvarar för att testa sin egen kod. Johanna Szepanski har det övergripande ansvaret för att testerna utförs och går igenom.
+
+Arbetsfördelning och hur projektet framskrider diskuteras vid dagliga morgonmöten kl 10. Kunden uppdateras med delleveranser fredagar 9.15. Veckosammanställning kl 15.00 fredagar.
+
+Programmeringen fördelas enligt följande
+Backend: Johanna Cornejo, Anna Iosif och Johanna Szepanski
+Frontend: Mattias Wikström, Sonny Kjellberg
+Flexibel resurs: Robin Karlsson
 
 
 
