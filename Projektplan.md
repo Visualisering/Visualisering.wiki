@@ -78,7 +78,7 @@ Backlog förs som Github issues och utgår från projektkraven. Alla medlemmar i
 
 [Versionshantering sker genom Github och enligt följande mönster.](https://public.3.basecamp.com/p/qTqb7P4z9D5Cx4ELWs6MN3DS)
 
-Applikationen byggs genom testdriven utveckling och enskilda projektmedlemmar ansvarar för att testa sin egen kod. Johanna Szepanski har det övergripande ansvaret för att testerna utförs och går igenom.
+Applikationen byggs genom testdriven utveckling och enskilda projektmedlemmar ansvarar för att testa sin egen kod. Travis säkerställer att ingen kod kan commitas till Github om testerna inte går igenom.
 
 Arbetsfördelning och hur projektet framskrider diskuteras vid dagliga morgonmöten kl 10. Kunden uppdateras med delleveranser fredagar 9.15. Veckosammanställning kl 15.00 fredagar.
 
