@@ -43,7 +43,7 @@ Projektmedarbetare resurser, totalt 1080 timmar fördelat på 6 faser:<br>
 |Elaboration |240 h |
 |Construction |360 h |
 |Transition |120 h |
-|Transition |120 h |
+|Avslut |120 h |
 
 Verktyg:<br> 
 API från kund där datat består av studenternas användarnamn och plats de befinner sig på. 
