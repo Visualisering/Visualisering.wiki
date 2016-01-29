@@ -20,7 +20,7 @@ Sonny Kjellberg, sk222sw@student.lnu.se<br>
 Data/IT-institutionen flyttar om två till det nya universitetsområdet i Kalmar hamn. Idag bedrivs, i dessa lokaler, utbildningar inom sjöfart och det visuella intrycket måste därför förändras i samband med flytten. Uppdragsgivaren vill att alla som vistas i eller besöker institutionen ska känna den aktivitet, puls, tekniska framåtanda och kreativitet som buzzar överallt i alla lokaler. Som en del i denna strävan kommer ett antal skärmar sättas upp på väggarna. Vårt uppdrag är att skapa innehållet till en eller flera av dessa skärmar. Uppdraget ingår i kursen Webbprojekt 1DV411.
 
 **Syfte**<br>
-Alla som stiger ur hissen på våning 4 ska känna att det här är en institution som andas framtid, aktivitet, och framåtanda. Här finns människor med idéer, som hänger med i nya tekniker och lär ut för näringslivet värdefull kunskap i tiden. Oavsett om det är studenter, lärare, forskare eller representanter från näringslivet ska lokalerna kännas inspirerande, spännande och kokande av aktivitet. Syftet med vårt uppdrag är att visuellt bidra till att förmedla den känslan och visa några axplock av allt det som faktiskt sker bakom alla dessa tangentbordstryckningar och datorskärmar.
+Alla som stiger ur hissen på våning 4 ska känna att det här är en institution som andas framtid, aktivitet, high-tech och framåtanda. Här finns människor med idéer, som hänger med i nya tekniker och lär ut för näringslivet värdefull kunskap i tiden. Oavsett om det är studenter, lärare, forskare eller representanter från näringslivet ska lokalerna kännas inspirerande, spännande och kokande av aktivitet. Syftet med vårt uppdrag är att visuellt bidra till att förmedla den känslan och visa några axplock av allt det som faktiskt sker bakom alla dessa tangentbordstryckningar och datorskärmar.
 
 **Mål**<br>
 Skapa en applikation som stärker den image institutionen vill förmedla. 
@@ -53,14 +53,14 @@ Basecamp för projekthantering och textkommunikation.
 Git för versionshantering.
 
 **Tidplan**<br> 
-Tidsplan finns här: (skulle kunna klistra in på slutet istället?)
+Tidsplan finns här:
 https://docs.google.com/spreadsheets/d/1B3mb78qvBtbWP3Z_c9p-Du-8lQpn1VKgfP1tcIbREmk/edit#gid=0
 
 **Tekniker**<br> 
-Frontend: Javascript
-Backend: Javascript, Node
-Bibliotek:
-Ramverk: React, Express
+Frontend: Javascript<br> 
+Backend: Javascript, Node<br> 
+Bibliotek:<br> 
+Ramverk: React, Express<br> 
 
 **Kommunikationsplan**<br>
 Internt:<br>
@@ -86,7 +86,6 @@ Programmeringen fördelas enligt följande
 Backend: Johanna Cornejo, Anna Iosif och Johanna Szepanski<br>
 Frontend: Mattias Wikström, Sonny Kjellberg<br>
 Flexibel resurs: Robin Karlsson<br>
-
 
 
 
