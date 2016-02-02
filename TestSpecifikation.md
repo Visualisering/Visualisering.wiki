@@ -1,22 +1,22 @@
 # Testspecifikation
 
-### Syfte
+**Syfte**<br>
 Testspecifikationen skapar riktlinjer för vilka aspekter av applikationen som ska testas. Specifikationen är främst avsedd för projektledare, utvecklare och testare. I vissa fall kan det vara lämpligt att visa delar av testspecifikationen för kund i syfte att fastställa önskat slutresultat.
 
-### Fokus
+**Fokus**<br>
 Då applikationen kommer rulla via ett webbgränssnitt helt utan interaktion från användare kommer fokus att ligga på att testa kommunikationen mellan klient, server och övriga API:er,  prestanda och att applikationen trots frånfälle av internet eller serverproblem fungerar visuellt. Även validering av in-och utdata kommer att testas så det inte är möjligt att skicka skadlig kod mellan klient, server och via API:er.
 
-### Prestanda
+**Prestanda**<br>
 Visuellt ska det upplevas att den data som renderas på skärmen kommer i ett ständigt flöde. Det är viktigt att sidan inte behöver laddas om och att datahämtning på servern är helt färdig innan uppdaterad data levereras till klienten.
 
-Appliktionen ska köras via ett webbgränssnitt och kommer följande miljöer att testas:
-Chrome v 27
-Safari v 6.0.5
-Firefox v 22
-IE v 10.0.6
-Opera v 12.15
+Appliktionen ska köras via ett webbgränssnitt och kommer följande miljöer att testas:<br>
+Chrome v 27<br>
+Safari v 6.0.5<br>
+Firefox v 22<br>
+IE v 10.0.6<br>
+Opera v 12.15<br>
 
-### Primärt flöde
+**Primärt flöde**<br>
 1. Applikationen hämtar information om studenter från JSON-fil.
 2. Utifrån den enskilde studentens platsdata hämtas latitud och longitud från Open Street map.
 3. Utifrån den enskilde studentens användarnamn hämtas det senaste dygnets commits från github.
@@ -30,20 +30,20 @@ Opera v 12.15
 2. Kontakten mellan klient och skolans server ligger nere, varpå data inte kan uppdateras.
 3. Klienten är offline.
 
-### Testprocedurer
+**Testprocedurer**<br>
 Utvecklingen sker enligt ett testdrivet mönster. Automatiska tester körs med hjälp av Travis vid commits till Github. Kodtester skrivs med hjälp av Mocha, Chai och Expect. 
 
-**Enhetstester:**
+_Enhetstester:_<br>
 Används för att testa modeller. Modeller implementeras enligt ett testdrivet kodmönster för att säkerställa validering av modellens egenskaper. Buggar åtgärdas direkt av utvecklaren. Saknas möjlighet att åtgärda buggen direkt ska buggkommentar skrivas i samband med commit till Github. Efter slutfört test med önskat resultat ska testfallet godkännas och signeras i testdokumentationen.
 
 Ex. att en student måste ha användarnamn och position.
 
-**Funktionstester:**
+_Funktionstester:_<br>
 Används framförallt i samband med controllers och vyer för att testa applikationens beteendekrav. De säkerställer att sammankopplade enheter interagerar på ett korrekt sätt och i rätt ordning. Buggar åtgärdas direkt av utvecklaren. Saknas möjlighet att åtgärda buggen direkt ska buggkommentar skrivas i samband med commit till Github. Efter slutfört test med önskat resultat ska testfallet godkännas och signeras i testdokumentationen.
 
 Ex. För att kunna leverera commitens position måste studendata först hämtas från modellen student för att sedan används för att hämta latitud och longitud. 
 
-**Integrationstester:**
+_Integrationstester:_<br>
 Används för att testa hela applikationens flöde. Främst testas interaktionen mellan klient och server, men också prestandakrav och miljökrav.
 
 
