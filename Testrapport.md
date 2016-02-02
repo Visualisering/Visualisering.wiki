@@ -6,7 +6,6 @@
 5. Visualisera kodbitar från commits.
 6. Data ska hämtas från server och renderas i klienten utan några synbara reloads.
 
-
 ### Backend
 | Kravnr | Testfall | Indata | Utfall | Godkänt datum |Testare|
 |----|----------------------|---------|-----------|--------|---------|
@@ -27,7 +26,7 @@
 |3|Ta emot data från servern|socket.io|data innehåller tillräckligt många commits| | |
 |4|Plocka ut lat och long|data från server|data innehåller lat och long och att de är i giltigt format| | |
 |4|Rendera position på jordglob|lat + long|jordgloben plottar ut positionerna på någorlunda rätt plats| | |
-|4|position blir svagare ju äldre commit är|timestamp|äldre commits är svagare än nyare| | |
+|4|Position blir svagare ju äldre commit är|timestamp|äldre commits är svagare än nyare| | |
 |5|Potentiellt skadlig kod oskadligörs|commitkod|"escapad" kod som inte körs| | |
 
 ### Övergripande
