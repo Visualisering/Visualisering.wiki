@@ -2,7 +2,7 @@
 
 ### [Vision] (https://github.com/Visualisering/Visualisering/wiki/Vision)
 
-###[Projektplan](https://docs.google.com/a/student.lnu.se/document/d/1Mt-K8h4rF8u2FD7xNguvU3lb_WQDiGgah1tyMO4Toxs/edit?usp=sharing)
+###[Projektplan](https://github.com/Visualisering/Visualisering/wiki/Projektplan)
 
 ### Kravspecifikation
 
