@@ -24,3 +24,6 @@
 
 ### Tidsrapportering
 Tidsrapportera [här] (https://docs.google.com/spreadsheets/d/1xyYbHxqqhIzyLSaL2UUND38EUP5CPvu2KurOmY77YWQ/edit#gid=0)!
+
+### Tester
+Under denna iteration testas olika ramverk och tekniker.
