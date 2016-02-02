@@ -29,9 +29,13 @@
 ### Tidsrapportering
 Tidsrapportera [här] (https://docs.google.com/spreadsheets/d/1xyYbHxqqhIzyLSaL2UUND38EUP5CPvu2KurOmY77YWQ/edit#gid=0)!
 
-### Tester
-
-###
+**Tester iteration 2**<br>
 | Kravnr | Testfall | Indata | Utfall | Godkänt datum |Testare|
 |----|----------------------|---------|-----------|--------|---------|
-|1|Inga synliga reloads i kommunikation mellan klient och server||| | |
+|1|Endpoint Github commits|url + studentens användarnamn|data i form av commits per användarnamn| |
+|1|Plocka ut kod från commits|url från ovanstående testfall|data i form av kod| |
+|1|Endpoint Open Street maps |url + position|responskod 200, data i form av JSON | |
+|1|Validera positionsdata|respons från ovanstående testfall|data i form av latitud och longitud per studentobjekt| |
+|4|Rendera position på jordglob|lat + long|jordgloben plottar ut positionerna på någorlunda rätt plats| | |
+|4|Position blir svagare ju äldre commit är|timestamp|äldre commits är svagare än nyare| | |
+
