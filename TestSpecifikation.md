@@ -26,9 +26,9 @@ Opera v 12.15<br>
 7. Klienten renderar ut commitkod som mindre kodblock i textform.<br>
 
 **Alternativt flöde**<br>
-1. Serverkontakt med olika Api:er ligger nere, varpå data inte kan uppdateras.
-2. Kontakten mellan klient och skolans server ligger nere, varpå data inte kan uppdateras.
-3. Klienten är offline.
+1. Serverkontakt med olika Api:er ligger nere, varpå data inte kan uppdateras.<br>
+2. Kontakten mellan klient och skolans server ligger nere, varpå data inte kan uppdateras.<br>
+3. Klienten är offline.<br>
 
 **Testprocedurer**<br>
 Utvecklingen sker enligt ett testdrivet mönster. Automatiska tester körs med hjälp av Travis vid commits till Github. Kodtester skrivs med hjälp av Mocha, Chai och Expect. 
