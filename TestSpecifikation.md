@@ -30,6 +30,14 @@ Opera v 12.15<br>
 2. Kontakten mellan klient och skolans server ligger nere, varpå data inte kan uppdateras.<br>
 3. Klienten är offline.<br>
 
+**Krav att testa **<br>
+1. Hämta ut data från api:er.
+2. Skicka upp data från server till klient via websockets.
+3. Hämta data på klient från server via websockets.
+4. Visualisera en jordglob och rendera ut positioner.
+5. Visualisera kodbitar från commits.
+6. Data ska hämtas från server och renderas i klienten utan några synbara reloads.
+
 **Testprocedurer**<br>
 Utvecklingen sker enligt ett testdrivet mönster. Automatiska tester körs med hjälp av Travis vid commits till Github. Kodtester skrivs med hjälp av Mocha, Chai och Expect. 
 
