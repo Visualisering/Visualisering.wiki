@@ -36,6 +36,6 @@ Tidsrapportera [här] (https://docs.google.com/spreadsheets/d/1xyYbHxqqhIzyLSaL2
 |1|Plocka ut kod från commits|url från ovanstående testfall|data i form av kod| |
 |1|Endpoint Open Street maps |url + position|responskod 200, data i form av JSON | |
 |1|Validera positionsdata|respons från ovanstående testfall|data i form av latitud och longitud per studentobjekt| |
-|4|Rendera position på jordglob|lat + long|jordgloben plottar ut positionerna på någorlunda rätt plats| | |
-|4|Position blir svagare ju äldre commit är|timestamp|äldre commits är svagare än nyare| | |
+|4|Rendera position på jordglob|lat + long|jordgloben plottar ut positionerna på någorlunda rätt plats| | 
+|4|Position blir svagare ju äldre commit är|timestamp|äldre commits är svagare än nyare| | 
 
