@@ -17,15 +17,15 @@ IE v 10.0.6<br>
 Opera v 12.15<br>
 
 **Primärt flöde**<br>
-1. Applikationen hämtar information om studenter från JSON-fil.
-2. Utifrån den enskilde studentens platsdata hämtas latitud och longitud från Open Street map.
-3. Utifrån den enskilde studentens användarnamn hämtas det senaste dygnets commits från github.
-4. Utifrån den data som returneras från Github hämtas commitkod från samma källa.
-5. Via websockets pushas data, samlad per commit, till klient.
-6. Klienten renderar ut commitens position på en jordglob.
-7. Klienten renderar ut commitkod som mindre kodblock i textform.
+1. Applikationen hämtar information om studenter från JSON-fil.<br>
+2. Utifrån den enskilde studentens platsdata hämtas latitud och longitud från Open Street map.<br>
+3. Utifrån den enskilde studentens användarnamn hämtas det senaste dygnets commits från github.<br>
+4. Utifrån den data som returneras från Github hämtas commitkod från samma källa.<br>
+5. Via websockets pushas data, samlad per commit, till klient.<br>
+6. Klienten renderar ut commitens position på en jordglob.<br>
+7. Klienten renderar ut commitkod som mindre kodblock i textform.<br>
 
-### Alternativt flöde
+**Alternativt flöde**<br>
 1. Serverkontakt med olika Api:er ligger nere, varpå data inte kan uppdateras.
 2. Kontakten mellan klient och skolans server ligger nere, varpå data inte kan uppdateras.
 3. Klienten är offline.
