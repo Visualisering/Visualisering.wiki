@@ -8,7 +8,7 @@
 
 ### [Product Backlog](https://github.com/Visualisering/Visualisering/wiki/Product-Backlog)
 
-### Testspecifikation
+### [Testspecifikation](https://github.com/Visualisering/Visualisering/wiki/TestSpecifikation)
 
 ### Testrapport
 
