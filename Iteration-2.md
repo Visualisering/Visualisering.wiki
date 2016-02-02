@@ -30,3 +30,8 @@
 Tidsrapportera [här] (https://docs.google.com/spreadsheets/d/1xyYbHxqqhIzyLSaL2UUND38EUP5CPvu2KurOmY77YWQ/edit#gid=0)!
 
 ### Tester
+
+###
+| Kravnr | Testfall | Indata | Utfall | Godkänt datum |Testare|
+|----|----------------------|---------|-----------|--------|---------|
+|1|Inga synliga reloads i kommunikation mellan klient och server||| | |
