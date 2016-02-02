@@ -20,12 +20,7 @@
 ### Att göra vecka 5
 
 ### Sprint-backlog
-
-| Nr  |  Uppgift | Eventuellt kravid  |  Kommentar |  Uppgift färdig när | Ansvarig| Färdigt?|
-|---|---|---|---|---|---|---|
-|1| | |   | |
-
-
+Vi använder oss av Github-issues och Waffle.io för sprintplanering. Här finns en sammanställning av [issues](https://github.com/issues?utf8=✓&q=is%3Aopen+is%3Aissue+user%3AVisualisering+) och här finns KANBAN-boards för projektet: [backend](https://waffle.io/Visualisering/Visualisering-backend) och [frontend](https://waffle.io/Visualisering/Visualisering).
 ### Tidsrapportering
 Tidsrapportera [här] (https://docs.google.com/spreadsheets/d/1xyYbHxqqhIzyLSaL2UUND38EUP5CPvu2KurOmY77YWQ/edit#gid=0)!
 
@@ -38,4 +33,3 @@ Tidsrapportera [här] (https://docs.google.com/spreadsheets/d/1xyYbHxqqhIzyLSaL2
 |1|Validera positionsdata|respons från ovanstående testfall|data i form av latitud och longitud per studentobjekt| | |
 |4|Rendera position på jordglob|lat + long|jordgloben plottar ut positionerna på någorlunda rätt plats| | |
 |4|Position blir svagare ju äldre commit är|timestamp|äldre commits är svagare än nyare| | |
-
