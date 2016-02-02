@@ -29,7 +29,7 @@
 ### Tidsrapportering
 Tidsrapportera [här] (https://docs.google.com/spreadsheets/d/1xyYbHxqqhIzyLSaL2UUND38EUP5CPvu2KurOmY77YWQ/edit#gid=0)!
 
-**Tester iteration 2**
+**Tester iteration 2**<br>
 | Kravnr | Testfall | Indata | Utfall | Godkänt datum |Testare|
 |----|----------------------|---------|-----------|--------|---------|
 |1|Endpoint Github commits|url + studentens användarnamn|data i form av commits per användarnamn| |
