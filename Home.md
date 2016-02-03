@@ -4,7 +4,7 @@
 
 ###[Projektplan](https://github.com/Visualisering/Visualisering/wiki/Projektplan)
 
-### Kravspecifikation
+### [Kravspecifikation](https://github.com/Visualisering/Visualisering/wiki/Kravspecifikation)
 
 ### [Product Backlog](https://github.com/Visualisering/Visualisering/wiki/Product-Backlog)
 
