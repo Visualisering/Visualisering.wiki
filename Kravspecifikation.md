@@ -34,3 +34,11 @@ Förtydligande av kravlistan:
 Grund för - Kravet behöver vara färdigt för att följande krav ska kunna uppfyllas
 Testfall - Testfalls-Id kopplade till kravet
 Förkrav - Vilka krav behöver vara uppfyllda för att detta krav ska kunna uppfyllas
+
+## Baskrav
+
+Hämta information från tjänster som skolan använder
+Man ska kunna välja vilken information som ska användas
+Man ska kunna välja på vilket sätt informationen ska visualiseras
+Fungera i helskärmsläge
+Visuellt snyggt (Ledord: flashigt, iögonfallande)
