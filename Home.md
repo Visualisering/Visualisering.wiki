@@ -31,5 +31,3 @@
 ### [Tidrapport] (https://docs.google.com/spreadsheets/d/1xyYbHxqqhIzyLSaL2UUND38EUP5CPvu2KurOmY77YWQ/edit#gid=0)
 
 ### Ordlista
-
-### [Mötesanteckningar](https://github.com/rk222ev/Visualisering/wiki/M%C3%B6tesanteckningar)
