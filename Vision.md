@@ -18,3 +18,5 @@ Baskraven är:
 4. Fungera i helskärmsläge
 
 5. Visuellt snyggt (Ledord: flashigt, iögonfallande)
+
+/OK, Johan Leitet
