@@ -6,7 +6,7 @@
 
 ### [Kravspecifikation](https://github.com/Visualisering/Visualisering/wiki/Kravspecifikation)
 
-### [Product Backlog](https://github.com/Visualisering/Visualisering/wiki/Product-Backlog)
+### [Product Backlog](https://github.com/issues?user=Visualisering)
 
 ### [Testspecifikation](https://github.com/Visualisering/Visualisering/wiki/TestSpecifikation)
 
