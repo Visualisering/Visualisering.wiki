@@ -10,7 +10,7 @@
 
 ### [Testspecifikation](https://github.com/Visualisering/Visualisering/wiki/TestSpecifikation)
 
-### Testrapport
+### [Testrapport](https://github.com/Visualisering/Visualisering/wiki/TestRapport)
 
 ### [Risklista](https://github.com/Visualisering/Visualisering/wiki/Risklista)
 
