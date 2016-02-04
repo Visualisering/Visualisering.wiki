@@ -20,7 +20,7 @@
 * [Uppstart](https://github.com/rk222ev/Visualisering/wiki/Uppstart)
 * [Iteration 1 (Inception)] (https://github.com/Visualisering/Visualisering/wiki/Iteration-1)
 * [Iteration 2 (Inception)] (https://github.com/Visualisering/Visualisering/wiki/Iteration-2)
-* Iteration 3 (Elaboration)
+* [Iteration 3 (Inception)] (https://github.com/Visualisering/Visualisering/wiki/Iteration-3)
 * Iteration 4 (Elaboration)
 * Iteration 5 (Construction)
 * Iteration 6 (Construction)
