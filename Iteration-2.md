@@ -34,3 +34,8 @@ Tidsrapportera [här] (https://docs.google.com/spreadsheets/d/1xyYbHxqqhIzyLSaL2
 |1|Validera positionsdata|respons från ovanstående testfall|data i form av latitud och longitud per studentobjekt|4/12|AI|
 |4|Rendera position på jordglob|lat + long|jordgloben plottar ut positionerna på någorlunda rätt plats|4/12|RK|
 |4|Position blir svagare ju äldre commit är|timestamp|äldre commits är svagare än nyare|4/12 |RK|
+
+## Uppföljning iteration 2
+Antal uppgifter avklarade:
+Total tid lagd i iterationen:
+Viktiga uppgifter som skjuts till nästa iteration:
