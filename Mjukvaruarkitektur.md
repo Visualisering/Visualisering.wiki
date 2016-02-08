@@ -30,6 +30,9 @@ Den valda strukturen främjar ett enkelt dataflöde där state hålls väldigt k
 på så sätt underlättar arbetet med den data som systemet använder sig av. Komponenter blir
 fristående och det API som exponeras blir väldigt enkelt.
 
+Insteget för nya utvecklare blir väldigt litet då man enkelt kan komponera sina egna komponenter
+och enkelt koppla upp denna mot en fristående datakälla.
+
 
 ### Backend
 
