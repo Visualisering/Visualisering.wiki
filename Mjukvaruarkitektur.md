@@ -42,6 +42,9 @@ och enkelt koppla upp denna mot en fristående datakälla.
 - Enkelt att vidare utveckla
 - Modulärt
 	Att direkt undersöka ett modulärt system underlättar stort för projektet.
+#### API
+- Github
 
 #### Bibliotek
+- Octonode
 
