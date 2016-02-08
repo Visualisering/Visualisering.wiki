@@ -13,26 +13,28 @@ Det är viktigt att alla kan förstå den valda arkitekturen och att man inte k�
 ---
 ## Övergripande
 
-Projektet innebär två separate delprojekt. Ett för backend och ett för frontend. Detta för att underlätta arbetet med att bygga modulära och anpassningsbara system.
+Projektet innebär två separata delprojekt. Ett för backend och ett för frontend. Detta för att underlätta arbetet med att bygga modulära och anpassningsbara system.
 
 
 ### Frontend
 
 #### Arkitekturellt signifikanta krav
 - Open source
-	Ställer krav på val av projektets komponenter
+    - Ställer krav på val av projektets komponenter
 - Javascript
 	
-#### Apier
 
 #### Bibliotek
 - React
 - Redux
 
 #### Implementation
-All data ska hanteras genom en immutable datastore skriven med hjälp av bibliotektet redux.
-Data skickas in i varje react komponent som ansvarar för rendering av ett korrekt element. 
+All data ska hanteras genom en immutable datastore skriven med hjälp av bibliotektet Redux.
+Data skickas in i varje React komponent som ansvarar för rendering av ett korrekt element. 
 Komponenterna i sin tur kan använda olika bibliotek. Varje komponent skall vara fristående.
+och placeras i "components" mappen.
+En komponents eventuella inställningar ska läsas in som props och lagras i en separat fil
+för inställningar.
 
 #### Konsekvenser
 Den valda strukturen främjar ett enkelt dataflöde där state hålls väldigt kontrollerat och
