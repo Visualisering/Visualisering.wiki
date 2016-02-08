@@ -1,0 +1,7 @@
+Syftet med mjukvaruarkitekturen är strukturera mjukvaran så att kraven enkelt kan implementeras och att visa på strukturens konsekvenser. För att göra detta så väljer man ut ett fåtal krav och implementerar dessa enligt den bestämda strukturen, dessa utvalda krav brukar kallas för “arkitekturellt signifikanta krav”. Att välja dessa krav är inte så lätt, man bör särskilt beakta kvalitetskrav och man skall ha med krav som behandlar alla delar av den valda strukturen. Målet är att övrig funktionalitet “enkelt” skall kunna implementeras givet strukturen och de implementerade arkitekturellt signifikanta kraven.
+Dokumentationsmässigt så består arkitekturen av:
+
+Lista arkitekturellt signifikanta krav och motivera varför just dessa krav valdes
+Beskrivning av vald struktur och hur de arkitekturellt signifikanta kraven implementerats mha strukturen. Beskrivs med text, klass- och interaktionsdiagram. Här kan det också vara viktigt att inte bara beskriva logiskt, utan även vart filer ska placeras, vilka api:er/bibliotek/komponenter som ska användas. Målet är att en ny utvecklare snabbt ska komma in på banan och kunna börja implementera nya features på ett bra sätt.
+Strukturens konsekvenser, vilka är strukturens fördelar, vilka är dess nackdelar.
+Det är viktigt att alla kan förstå den valda arkitekturen och att man inte känner någon oro för att något eller några viktiga krav ej går att implementera utan att förändra strukturen. Att ha en implementerad, testad och levererad arkitektur är ett krav för att få avsluta elaboration fasen.
