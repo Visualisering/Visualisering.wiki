@@ -33,7 +33,7 @@ fristående och det API som exponeras blir väldigt enkelt.
 
 ### Backend
 
-#### Akritekturellt signifikanta krav
+#### Arkitekturellt signifikanta krav
 - Node
 - Enkelt att bygga komponenter
 - Enkelt att vidare utveckla
