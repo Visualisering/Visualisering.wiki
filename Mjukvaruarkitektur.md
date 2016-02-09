@@ -22,8 +22,8 @@ Projektet innebär två separata delprojekt. Ett för backend och ett för front
 
 ├── index.html <br>
 ├── spec<br>
-│   └── components<br>
-│   └── datastores<br>
+│   ├── components<br>
+│   ├── datastores<br>
 ├── src<br>
 │   ├── components<br>
 │   ├── datastores<br>
