@@ -60,8 +60,9 @@ och enkelt koppla upp denna mot en fristående datakälla.
 
 #### Filstruktur
 ├── app<br>
+│   ├── services<br>
+│   ├── processors<br>
 │   ├── app.js<br>
 │   ├── config.js<br>
-│   ├── example_students.json<br>
 │   └── routes.js<br>
 └── test<br>
