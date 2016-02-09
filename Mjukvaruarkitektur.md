@@ -4,6 +4,8 @@
 
 Projektet innebär två separata delprojekt. Ett för backend och ett för frontend. Detta för att underlätta arbetet med att bygga modulära och anpassningsbara system.
 
+![System overview](https://dl.dropboxusercontent.com/u/2202977/iviz/overview.png)
+
 
 ### Frontend
 
