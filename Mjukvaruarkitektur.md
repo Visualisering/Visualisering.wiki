@@ -14,10 +14,20 @@ Projektet innebär två separata delprojekt. Ett för backend och ett för front
     - Ställer krav på val av projektets komponenter
 - Javascript
 	
-
 #### Bibliotek
 - React
 - Redux
+
+#### Filstruktur
+
+├── index.html <br>
+├── spec<br>
+│   └── components<br>
+│   └── datastores<br>
+├── src<br>
+│   ├── components<br>
+│   ├── datastores<br>
+│   └── index.js<br>
 
 #### Implementation
 All data ska hanteras genom en immutable datastore skriven med hjälp av bibliotektet Redux.
@@ -39,9 +49,6 @@ och enkelt koppla upp denna mot en fristående datakälla.
 ### Backend
 
 #### Arkitekturellt signifikanta krav
-- Node
-- Enkelt att bygga komponenter
-- Enkelt att vidare utveckla
 - Modulärt
 	Att direkt undersöka ett modulärt system underlättar stort för projektet.
 #### API
@@ -50,3 +57,10 @@ och enkelt koppla upp denna mot en fristående datakälla.
 #### Bibliotek
 - Octonode
 
+#### Filstruktur
+├── app<br>
+│   ├── app.js<br>
+│   ├── config.js<br>
+│   ├── example_students.json<br>
+│   └── routes.js<br>
+└── test<br>
