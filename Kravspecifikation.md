@@ -28,6 +28,14 @@
 * Man ska kunna välja vilka visualiseringar som ska användas, tex vilken Github-data som ska visualiseras
 * Eventuellt använda api:er från andra tjänster som Linnéuniversitetet utnyttjar, tex slack
 
+## Baskrav
+
+* Hämta information från tjänster som skolan använder
+* Man ska kunna välja vilken information som ska användas
+* Man ska kunna välja på vilket sätt informationen ska visualiseras
+* Fungera i helskärmsläge
+* Visuellt snyggt (Ledord: flashigt, iögonfallande)
+
 ## Kravlista
 
 | ID | Namn           | Grund för (id) | Status   | Beskrivning                                        | Testfall | Prio  | Förkrav(id) | Skrivet av        |   |
@@ -45,10 +53,4 @@
 * Testfall - Testfalls-Id kopplade till kravet
 * Förkrav - Vilka krav behöver vara uppfyllda för att detta krav ska kunna uppfyllas
 
-## Baskrav
 
-* Hämta information från tjänster som skolan använder
-* Man ska kunna välja vilken information som ska användas
-* Man ska kunna välja på vilket sätt informationen ska visualiseras
-* Fungera i helskärmsläge
-* Visuellt snyggt (Ledord: flashigt, iögonfallande)
