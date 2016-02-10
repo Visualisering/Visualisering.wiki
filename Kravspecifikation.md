@@ -46,6 +46,7 @@
 | 4  | Jordglob       |                | Påbörjad | Visualisera en jordglob och rendera positioner     |          | Medel | 3           | Johanna Szepanski |   |
 | 5  | Kodbitar       |                |          | Visualisera kodbitar från commits                  |          | Medel | 3           | Johanna Szepanski |   |
 | 6  | Rendering      |                |          | Rendera data på klienten utan synbara omladdningar |          | Medel | 3           | Johanna Szepanski |   |
+| 7  | Extern konfigurering |                |          | Inställningar skall lyftas ut till en extern fil |          | Medel |            | Robin Karlsson |   |
 |    |                |                |          |                                                    |          |       |             |                   |   |
 
 **Förtydligande av kravlistan:**
