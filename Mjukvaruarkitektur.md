@@ -24,14 +24,17 @@ Projektet innebär två separata delprojekt. Ett för backend och ett för front
 
 #### Filstruktur
 
-├── index.html <br>
-├── spec<br>
-│   ├── components<br>
-│   ├── datastores<br>
-├── src<br>
-│   ├── components<br>
-│   ├── datastores<br>
-│   └── index.js<br>
+```shell
+.
+├── index.html
+├── spec
+│   ├── components
+│   ├── datastores
+└── src
+    ├── components
+    ├── datastores
+    └── index.js
+ ```
 
 #### Implementation
 All data ska hanteras genom en immutable datastore skriven med hjälp av bibliotektet Redux.
@@ -74,12 +77,15 @@ Varje API blir en fristående entitet och har ett avgränsat beroende från de p
 
 
 #### Filstruktur
-├── app<br>
-│   ├── services<br>
-│   ├── processors<br>
-│   ├── app.js<br>
-│   ├── config.js<br>
-│   └── routes.js<br>
-└── test<br>
-│   ├── services<br>
-│   ├── processors<br>
+```shell
+.
+├── app
+│   ├── services
+│   ├── processors
+│   ├── app.js
+│   ├── config.js
+│   └── routes.js
+└── test
+    ├── services
+    └── processors
+```
