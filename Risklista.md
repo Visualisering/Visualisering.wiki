@@ -2,17 +2,14 @@
 
 | Prioritet | ID | Namn | S | K | 
 |-----------|----|------|---|---|
-| 20 | 1 | Visualisering | 4 | 5 |
-| 16 | 3 | Otydlig uppgiftsfördelning | 4 | 4 |
-| 9  | 4 | Arkitekturell spretighet | 3 | 3 |
-| 8  | 5 | Konflikter inom gruppen | 2 | 4 |
+| 15 | 1 | Visualisering | 3 | 5 |
+| 8 | 3 | Otydlig uppgiftsfördelning | 2 | 4 |
 | 5  | 1 | Github API koppling | 1 | 5 |
+| 4  | 5 | Konflikter inom gruppen | 1 | 4 |
+| 3  | 4 | Arkitekturell spretighet | 1 | 3 |
 
 
 ## 1. Github API koppling. P5
-
-- Sannolikhet 1
-- Konsekvens 5
 
 ### Bevakningsstrategi
 Tekniskt-ansvarig säkerställer att en Api nyckel skapas.
@@ -22,9 +19,6 @@ Går ej att minska konsekvens, vital del av projektet.
 Undersöka möjligheterna till att få tillgång till apit.
 
 ## 2. Visualisering P 20
-
-- Sannolikhet 4
-- Konsekvens 5
 
 ### Beskrivning 
 Hur skall datan visualiseras? Vilka verktyg skall användas?
@@ -42,9 +36,6 @@ Genom att tidigt i projektet undersöka ramverk och verktyg för visualisering k
 
 ## 3. Otydlig uppgiftsfördelning. P 16
 
-- Sannolikhet 4
-- Konsekvens 4
-
 ### Beskrivning
 Om alla inblandade inte tidigt vet vad var och en skall göra kan mycket tid gå till spillo, vilket kan s kada det slutgiltiga resultatet mycket.
 
@@ -59,9 +50,6 @@ Se ovan.
 
 
 ## 4. Arkitekturell spretighet. P 9
-
-- Sannolikhet 3
-- Konsekvens 3
 
 ### Beskrivning 
 Då systemet har som baskrav att vara modulärt krävs en genensam strategi för att hantera intergrationen  av systemets olika moduler.
@@ -79,8 +67,6 @@ Genom diskussion om arkitektur, agilt arbete och lintning.
 
 ## 5. Konflikter inom gruppen. P8
  
-- Sannolikhet 2
-- Konsekvens 4
 
 ### Beskrivning
 Olösta konflikter inom gruppen som leder till att projektmedlemmar inte trivs eller känner sig delaktiga  i arbetet och på så sätt ignorerar arbetsuppgifter.
