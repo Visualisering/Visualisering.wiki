@@ -30,8 +30,6 @@
 
 ## Kravlista
 
-### [Krav](https://docs.google.com/spreadsheets/d/1dqX78zpwEnptw1vnt57rSyeGXkYrX-IyZ-QMEG2V2uI/edit?usp=drive_web)
-
 | ID | Namn           | Grund för (id) | Status   | Beskrivning                                        | Testfall | Prio  | Förkrav(id) | Skrivet av        |   |
 |----|----------------|----------------|----------|----------------------------------------------------|----------|-------|-------------|-------------------|---|
 | 1  | API:användning | 2              | Påbörjad | Hämta data från API:er                             |          | Hög   |             | Sonny Kjellberg   |   |
