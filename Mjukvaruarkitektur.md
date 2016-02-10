@@ -11,9 +11,12 @@ Projektet innebär två separata delprojekt. Ett för backend och ett för front
 ### Frontend
 
 #### Arkitekturellt signifikanta krav
-- Open source
+- Projektkrav #2 Struktur
+    - Kundens önskan att få ett modulbaserat system ställer stora krav på strukturering.
+- Kvalitetskrav #1 Open source
     - Ställer krav på val av projektets komponenter
-- Javascript
+- Kvalitetskrar # 2 Prestanda
+    - Påverkar valet av teknik 
 	
 #### Bibliotek
 - React
@@ -50,13 +53,25 @@ och enkelt koppla upp denna mot en fristående datakälla.
 ### Backend
 
 #### Arkitekturellt signifikanta krav
-- Modulärt
-	Att direkt undersöka ett modulärt system underlättar stort för projektet.
+- Projektkrav #2 Struktur
+    - Kundens önskan att få ett modulbaserat system ställer stora krav på strukturering.
+- Kravlista #1 API-användning
+    - Kundensönskan ställer krav på att arkitekturen underlättar utökning med nya API.
+	
 #### API
 - Github
 
 #### Bibliotek
 - Octonode
+    - Githubs egna bibliotek.
+    
+#### Implementation
+Varje extern tjänst skapas som en fristående service som hanterar ett api vi arbetar mot. 
+Processors är modulspecifika data processerare som har till uppgift att förbereda datan så frontendens olika moduler enklelt kan efterfråga den information som den kräver.
+
+#### Konsekvens
+Varje API blir en fristående entitet och har ett avgränsat beroende från de processors som använder sig av det specifika APIt. Arkitekturen blir enkel och lätt att anpassa.
+
 
 #### Filstruktur
 ├── app<br>
@@ -66,3 +81,5 @@ och enkelt koppla upp denna mot en fristående datakälla.
 │   ├── config.js<br>
 │   └── routes.js<br>
 └── test<br>
+│   ├── services<br>
+│   ├── processors<br>
