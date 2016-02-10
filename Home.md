@@ -14,7 +14,7 @@
 
 ### [Risklista](https://github.com/Visualisering/Visualisering/wiki/Risklista)
 
-### Mjukvaruarkitektur
+### [Mjukvaruarkitektur](https://github.com/Visualisering/Visualisering/wiki/Mjukvaruarkitektur)
 
 ### [Iterationsplan] (https://docs.google.com/document/d/1lQB18Td-bLz51NwTY9Rq08j4X5x2O9IJlObJPZ5C_Yg/edit)
 * [Iteration 1 (Inception)] (https://github.com/Visualisering/Visualisering/wiki/Iteration-1)
