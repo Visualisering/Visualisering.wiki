@@ -32,6 +32,16 @@
 
 ### [Krav](https://docs.google.com/spreadsheets/d/1dqX78zpwEnptw1vnt57rSyeGXkYrX-IyZ-QMEG2V2uI/edit?usp=drive_web)
 
+| ID | Namn           | Grund för (id) | Status   | Beskrivning                                        | Testfall | Prio  | Förkrav(id) | Skrivet av        |   |
+|----|----------------|----------------|----------|----------------------------------------------------|----------|-------|-------------|-------------------|---|
+| 1  | API:användning | 2              | Påbörjad | Hämta data från API:er                             |          | Hög   |             | Sonny Kjellberg   |   |
+| 2  | Skicka data    | 3              | Påbörjad | Skicka data från server till klient                |          | Hög   | 1           | Johanna Szepanski |   |
+| 3  | Hämta data     | 4, 5, 6        |          | Hämta data på klient från server                   |          | Hög   | 2           | Johanna Szepanski |   |
+| 4  | Jordglob       |                | Påbörjad | Visualisera en jordglob och rendera positioner     |          | Medel | 3           | Johanna Szepanski |   |
+| 5  | Kodbitar       |                |          | Visualisera kodbitar från commits                  |          | Medel | 3           | Johanna Szepanski |   |
+| 6  | Rendering      |                |          | Rendera data på klienten utan synbara omladdningar |          | Medel | 3           | Johanna Szepanski |   |
+|    |                |                |          |                                                    |          |       |             |                   |   |
+
 **Förtydligande av kravlistan:**
 * Grund för - Kravet behöver vara färdigt för att följande krav ska kunna uppfyllas
 * Testfall - Testfalls-Id kopplade till kravet
