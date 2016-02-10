@@ -70,10 +70,10 @@ och enkelt koppla upp denna mot en fristående datakälla.
     
 #### Implementation
 Varje extern tjänst skapas som en fristående service som hanterar ett api vi arbetar mot. 
-Processors är modulspecifika data processerare som har till uppgift att förbereda datan så frontendens olika moduler enklelt kan efterfråga den information som den kräver.
+Processors är modulspecifika dataprocesserare som har till uppgift att förbereda data så frontendens olika moduler enkelt kan efterfråga just den information som den kräver.
 
 #### Konsekvens
-Varje API blir en fristående entitet och har ett avgränsat beroende från de processors som använder sig av det specifika APIt. Arkitekturen blir enkel och lätt att anpassa.
+Varje del av systemet blir en fristående enhet med få beroenden. Detta underlättar justering och utökning.
 
 
 #### Filstruktur
