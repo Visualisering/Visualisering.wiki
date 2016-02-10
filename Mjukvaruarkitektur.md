@@ -15,7 +15,7 @@ Projektet innebär två separata delprojekt. Ett för backend och ett för front
     - Kundens önskan att få ett modulbaserat system ställer stora krav på strukturering.
 - Kvalitetskrav #1 Open source
     - Ställer krav på val av projektets komponenter
-- Kvalitetskrar # 2 Prestanda
+- Kvalitetskrav # 2 Prestanda
     - Påverkar valet av teknik 
 	
 #### Bibliotek
