@@ -2,10 +2,10 @@
 
 ### Begränsningar
 
-1 Integritet - vad kan vi använda när vi hämtar information från Github
-2 Åtkomst - vad kan vi komma åt, och hur
-3 Bibliotek - vad kan vi använda oss av för bibliotek för att visualisera data
-4 Egna begränsningar - nya tekniker
+1. Integritet - vad kan vi använda när vi hämtar information från Github
+2. Åtkomst - vad kan vi komma åt, och hur
+3. Bibliotek - vad kan vi använda oss av för bibliotek för att visualisera data
+4. Egna begränsningar - nya tekniker
 
 ### Projektkrav
 
