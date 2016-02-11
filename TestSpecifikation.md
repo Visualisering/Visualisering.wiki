@@ -16,28 +16,6 @@ Firefox v 22<br>
 IE v 10.0.6<br>
 Opera v 12.15<br>
 
-**Primärt flöde**<br>
-1. Applikationen hämtar information om studenter från JSON-fil.<br>
-2. Utifrån den enskilde studentens platsdata hämtas latitud och longitud från Open Street map.<br>
-3. Utifrån den enskilde studentens användarnamn hämtas det senaste dygnets commits från github.<br>
-4. Utifrån den data som returneras från Github hämtas commitkod från samma källa.<br>
-5. Via websockets pushas data, samlad per commit, till klient.<br>
-6. Klienten renderar ut commitens position på en jordglob.<br>
-7. Klienten renderar ut commitkod som mindre kodblock i textform.<br>
-
-**Alternativt flöde**<br>
-1. Serverkontakt med olika Api:er ligger nere, varpå data inte kan uppdateras.<br>
-2. Kontakten mellan klient och skolans server ligger nere, varpå data inte kan uppdateras.<br>
-3. Klienten är offline.<br>
-
-**Krav att testa **<br>
-1. Hämta ut data från api:er.
-2. Skicka upp data från server till klient via websockets.
-3. Hämta data på klient från server via websockets.
-4. Visualisera en jordglob och rendera ut positioner.
-5. Visualisera kodbitar från commits.
-6. Data ska hämtas från server och renderas i klienten utan några synbara reloads.
-
 **Testprocedurer**<br>
 Utvecklingen sker enligt ett testdrivet mönster. Automatiska tester körs med hjälp av Travis vid commits till Github. Kodtester skrivs med hjälp av Mocha, Chai och Expect. 
 
