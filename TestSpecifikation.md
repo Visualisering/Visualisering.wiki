@@ -16,6 +16,9 @@ Firefox v 22<br>
 IE v 10.0.6<br>
 Opera v 12.15<br>
 
+**Testfall**
+[Se testrapport](https://github.com/Visualisering/Visualisering/wiki/Testrapport)
+
 **Testprocedurer**<br>
 Utvecklingen sker enligt ett testdrivet mönster. Automatiska tester körs med hjälp av Travis vid commits till Github. Kodtester skrivs med hjälp av Mocha, Chai och Expect. 
 
