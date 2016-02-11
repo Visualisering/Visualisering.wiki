@@ -1,10 +1,15 @@
 ### Krav att testa 
-1. Hämta ut data från api:er.
-2. Skicka upp data från server till klient via websockets.
-3. Hämta data på klient från server via websockets.
-4. Visualisera en jordglob och rendera ut positioner.
-5. Visualisera kodbitar från commits.
-6. Data ska hämtas från server och renderas i klienten utan några synbara reloads.
+
+| ID | Namn           | Grund för (id) | Status   | Beskrivning                                        | Testfall | Prio  | Förkrav(id) | Skrivet av        |   |
+|----|----------------|----------------|----------|----------------------------------------------------|----------|-------|-------------|-------------------|---|
+| 1  | API:användning | 2              | Påbörjad | Hämta data från API:er                             |          | Hög   |             | Sonny Kjellberg   |   |
+| 2  | Skicka data    | 3              | Påbörjad | Skicka data från server till klient                |          | Hög   | 1           | Johanna Szepanski |   |
+| 3  | Hämta data     | 4, 5, 6        |          | Hämta data på klient från server                   |          | Hög   | 2           | Johanna Szepanski |   |
+| 4  | Jordglob       |                | Påbörjad | Visualisera en jordglob och rendera positioner     |          | Medel | 3           | Johanna Szepanski |   |
+| 5  | Kodbitar       |                |          | Visualisera kodbitar från commits                  |          | Medel | 3           | Johanna Szepanski |   |
+| 6  | Rendering      |                |          | Rendera data på klienten utan synbara omladdningar |          | Medel | 3           | Johanna Szepanski |   |
+| 7  | Extern konfigurering |                |          | Inställningar skall lyftas ut till en extern fil |          | Medel |            | Robin Karlsson |   |
+|    |                |                |          |                                                    |          |       |             |                   |   |
 
 ### Backend
 | Kravnr | Testfall | Indata | Utfall | Godkänt datum |Testare|
