@@ -9,32 +9,32 @@
 
 ### Projektkrav
 
-1 Det finns stora krav på dokumentation (i brist på bättre beskrivning…)
-2 Webbaserat - Ska i framtiden visas upp på TV-skärmar, men finnas på webben nu.
-3 Struktur - Modulbaserat.
-4 Det ska gå att köra på flera skärmar samtidigt med olika innehåll på olika skärmar.
-5 Open source
+1. Det finns stora krav på dokumentation (i brist på bättre beskrivning…)
+2. Webbaserat - Ska i framtiden visas upp på TV-skärmar, men finnas på webben nu.
+3. Struktur - Modulbaserat.
+4. Det ska gå att köra på flera skärmar samtidigt med olika innehåll på olika skärmar.
+5. Open source
 
 ### Kvalitetskrav
 
-1 Open source - Det ska vara kodat, kommenterat etc så att det ska fungera som open source
-2 Prestanda - Moderna webbläsare, bakåtkompabilitet är inte högprioriterat. Ska inte lagga eller ladda om.
-3 Användarvänlighet - Kommer i första hand användas av tekniskt kunniga personer
-4 Säkerhet - Inga formulär, etc som kan utnyttjas.
+1. Open source - Det ska vara kodat, kommenterat etc så att det ska fungera som open source
+2. Prestanda - Moderna webbläsare, bakåtkompabilitet är inte högprioriterat. Ska inte lagga eller ladda om.
+3. Användarvänlighet - Kommer i första hand användas av tekniskt kunniga personer
+4. Säkerhet - Inga formulär, etc som kan utnyttjas.
 
 ### Funktionella krav
 
-1 Lättillgängligt - Funka på webbläsare/större skärmar (viss responsivitet)
-2 Man ska kunna välja vilka visualiseringar som ska användas, tex vilken Github-data som ska visualiseras
-3 Eventuellt använda api:er från andra tjänster som Linnéuniversitetet utnyttjar, tex slack
+1. Lättillgängligt - Funka på webbläsare/större skärmar (viss responsivitet)
+2. Man ska kunna välja vilka visualiseringar som ska användas, tex vilken Github-data som ska visualiseras
+3. Eventuellt använda api:er från andra tjänster som Linnéuniversitetet utnyttjar, tex slack
 
 ### Baskrav
 
-1 Hämta information från tjänster som skolan använder
-2 Man ska kunna välja vilken information som ska användas
-3 Man ska kunna välja på vilket sätt informationen ska visualiseras
-4 Fungera i helskärmsläge
-5 Visuellt snyggt (Ledord: flashigt, iögonfallande)
+1. Hämta information från tjänster som skolan använder
+2. Man ska kunna välja vilken information som ska användas
+3. Man ska kunna välja på vilket sätt informationen ska visualiseras
+4. Fungera i helskärmsläge
+5. Visuellt snyggt (Ledord: flashigt, iögonfallande)
 
 ## Kravlista
 
