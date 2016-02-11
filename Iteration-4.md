@@ -1,7 +1,15 @@
-Iterationsplan 4, vecka 7
-Huvudmål för iterationen
 
-Övriga viktiga uppgifter
+#Iterationsplan 4, vecka 7
+##Huvudmål för iterationen
+Fastställande av mjukvaruarkitekur dokumenterad i källkod och systemdesign
+Skicka teknisk dokumentation till Emil och presentera den tekniska lösningen
+Elaboration Major Milestone
+
+##Övriga viktiga uppgifter
+Alla tekniska risker undanröjda
+Rutiner för testning fastställda
+Projektet uppskattas att vara genomförbart med bakgrund av den fastställda mjukvaruarkitekturen.
+Skicka material till referentgrupp för Elaboration
 
 Sprint-backlog
 
