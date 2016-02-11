@@ -20,7 +20,7 @@
 * [Iteration 1 (Inception)] (https://github.com/Visualisering/Visualisering/wiki/Iteration-1)
 * [Iteration 2 (Inception)] (https://github.com/Visualisering/Visualisering/wiki/Iteration-2)
 * [Iteration 3 (Inception)] (https://github.com/Visualisering/Visualisering/wiki/Iteration-3)
-* Iteration 4 (Elaboration)
+* [Iteration 4 (Elaboration)] (https://github.com/Visualisering/Visualisering/wiki/Iteration-4)
 * Iteration 5 (Construction)
 * Iteration 6 (Construction)
 * Iteration 7 (Construction)
