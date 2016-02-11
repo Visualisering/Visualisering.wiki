@@ -14,7 +14,7 @@
 
 ### Backend
 | Kravnr | TestId | Testfall | Indata | Utfall | Godkänt datum |Testare|
-|----|----------------------|---------|-----------|--------|---------|
+|----|-----|----------------------|---------|-----------|--------|---------|
 |1|1|Endpoint JSON-fil med studentobjekt|url|responskod 200, data i form av JSON| | |
 |1|2|Validera studentdata |respons från ovanstående testfall|varje studentobjekt ska ha ett användarnamn och position| | |
 |1|3|Endpoint Open Street maps |url + position|responskod 200, data i form av JSON | |
@@ -25,11 +25,9 @@
 |1|8|Spara data i ett commitobject|url från ovanstående testfall|egenskaper: lat, long, kod, timestamp| |
 |2|9|Pusha data till klient|socket.io|klienten får data med jämna intervall| |
 
-
-
 ### Frontend
 | Kravnr | TestId | Testfall | Indata | Utfall | Godkänt datum |Testare|
-|----|----------------------|---------|-----------|--------|---------|
+|----|-----|----------------------|---------|-----------|--------|---------|
 |3|10|Ta emot data från servern|socket.io|data uppdateras med jämna intervall| | |
 |3|11|Ta emot data från servern|socket.io|data innehåller tillräckligt många commits| | |
 |5|12|Plocka ut lat och long|data från server|data innehåller lat och long och att de är i giltigt format| | |
@@ -39,5 +37,5 @@
 
 ### Övergripande
 | Kravnr | TestId | Testfall | Indata | Utfall | Godkänt datum |Testare|
-|----|----------------------|---------|-----------|--------|---------|
-|6|16|Inga synliga reloads i kommunikation mellan klient och server||| | |
+|----|-----|----------------------|---------|-----------|--------|---------|
+|6, Kvalitetskrav 2|16|Inga synliga reloads i kommunikation mellan klient och server||| | |
