@@ -80,6 +80,9 @@ Varje del av systemet blir en fristående enhet med få beroenden. Detta underl�
 ```shell
 .
 ├── app
+    ├── controller
+    ├── models
+    ├── view
 │   ├── services
 │   ├── processors
 │   ├── app.js
