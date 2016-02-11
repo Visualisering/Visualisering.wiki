@@ -66,7 +66,7 @@ och enkelt koppla upp denna mot en fristående datakälla.
 
 #### Bibliotek
 - Node.js
-- Express.js (fundersam på om det behövs)
+- Express.js (fundersam på om det behövs?)
 - [ws](https://www.npmjs.com/package/ws)
 - Octonode
     - Githubs egna bibliotek.
