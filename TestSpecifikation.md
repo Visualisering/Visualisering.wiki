@@ -31,6 +31,10 @@ Ex. För att kunna leverera commitens position måste studendata först hämtas 
 _Integrationstester:_<br>
 Används för att testa hela applikationens flöde. Främst testas interaktionen mellan klient och server, men också prestandakrav och miljökrav.
 
+_Systemtester:_<br>
+Utförs kontinuerligt genom testdeploy till testserver. 
+[Applikationen](https://fast-wildwood-80909.herokuapp.com/)
+
 
 
 
