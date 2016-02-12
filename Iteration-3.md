@@ -19,8 +19,8 @@ Här finns en sammanställning av [issues](https://github.com/issues?utf8=✓&q=
 ### Tidsrapportering
 Tidsrapportera [här] (https://docs.google.com/spreadsheets/d/1xyYbHxqqhIzyLSaL2UUND38EUP5CPvu2KurOmY77YWQ/edit#gid=0)!
 
-### Tester
+### Tester iteration 3
 
 | Kravnr | Testfall | Indata | Utfall | Godkänt datum |Testare|
 |----|----------------------|---------|-----------|--------|---------|
-|  |  |  |  | | |
+|1|1,2,3,4 Flödet hämta studenter, hämta position, spara som user objekt|Jsonfil med studenter|Jsonfil med users|12/2|JS |
