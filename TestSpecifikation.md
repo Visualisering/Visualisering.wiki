@@ -10,11 +10,7 @@ Då applikationen kommer rulla via ett webbgränssnitt helt utan interaktion fr�
 Visuellt ska det upplevas att den data som renderas på skärmen kommer i ett ständigt flöde. Det är viktigt att sidan inte behöver laddas om och att datahämtning på servern är helt färdig innan uppdaterad data levereras till klienten.
 
 Appliktionen ska köras via ett webbgränssnitt och kommer följande miljöer att testas:<br>
-Chrome v 27<br>
-Safari v 6.0.5<br>
-Firefox v 22<br>
-IE v 10.0.6<br>
-Opera v 12.15<br>
+Senaste versionen av Chrome.
 
 **Testfall**
 [Se testrapport](https://github.com/Visualisering/Visualisering/wiki/Testrapport)
