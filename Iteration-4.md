@@ -27,3 +27,6 @@ Tidsrapportera [här] (https://docs.google.com/spreadsheets/d/1xyYbHxqqhIzyLSaL2
 Tester
 
 Kravnr	Testfall	Indata	Utfall	Godkänt datum	Testare
+
+
+### Uppföljning av iterationen
