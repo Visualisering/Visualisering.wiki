@@ -23,9 +23,18 @@ Här finns en sammanställning av [issues](https://github.com/issues?utf8=✓&q=
 Tidsrapportera [här] (https://docs.google.com/spreadsheets/d/1xyYbHxqqhIzyLSaL2UUND38EUP5CPvu2KurOmY77YWQ/edit#gid=0)!
 
 ### Uppföljning av iterationen
-Antal issues avklarade: 
+Antal issues avklarade: 17
 
-Vilka issues flyttas fram till nästa iteration:  
+Följande issues flyttas fram:
+ 
+https://github.com/Visualisering/Visualisering-backend/issues/16
+
+https://github.com/Visualisering/Visualisering-frontend/issues/20
+
+https://github.com/Visualisering/Visualisering-frontend/issues/9
+
+https://github.com/Visualisering/Visualisering-backend/issues/24
+
 
 Total tid för iterationen:
 
@@ -39,7 +48,6 @@ Total tid lagd i projektet:
 |1|6 Validera Commit objekt|En User, timestamp, code |Error: saknar organtisation|17/2|JS |
 |1|6 Validera Commit objekt|En User, timestamp, organisation|Error: saknar code|17/2|JS |
 |1|6 Validera Commit objekt|En User av typen string|Error: User ska vara av typen objekt|17/2|JS |
-
 
 
 
