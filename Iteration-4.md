@@ -45,6 +45,8 @@ Total tid lagd i projektet:
 |1|6 Validera Commit objekt|En User, organisation, code |Error: saknar timestamp|17/2|JS |
 |1|6 Validera Commit objekt|En User, timestamp, code |Error: saknar organtisation|17/2|JS |
 |1|6 Validera Commit objekt|En User, timestamp, organisation|Error: saknar code|17/2|JS |
+|1|6 Validera Commit objekt|En User av typen string|Error: User ska vara av typen objekt|17/2|JS |
+
 
 
 
