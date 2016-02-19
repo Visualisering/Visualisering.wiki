@@ -37,3 +37,14 @@ Vilka issues flyttas fram till nästa iteration:
 Total tid för iterationen:
 
 Total tid lagd i projektet:
+
+| Kravnr | Testfall | Indata | Utfall | Godkänt datum |Testare|
+|----|----------------------|---------|-----------|--------|---------|
+|1|6 Validera Commit objekt|En User, timestamp, organisation, code |Ett validerat commitobjekt med egenskaper av rätt typ|17/2|JS |
+|1|6 Validera Commit objekt|timestamp, organisation, code |Error: saknar objekt|17/2|JS |
+|1|6 Validera Commit objekt|En User, organisation, code |Error: saknar timestamp|17/2|JS |
+|1|6 Validera Commit objekt|En User, timestamp, code |Error: saknar organtisation|17/2|JS |
+|1|6 Validera Commit objekt|En User, timestamp, organisation|Error: saknar code|17/2|JS |
+
+
+
