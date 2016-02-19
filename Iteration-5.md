@@ -21,11 +21,6 @@ Här finns en sammanställning av [issues](https://github.com/issues?utf8=✓&q=
 Tidsrapportera [här] (https://docs.google.com/spreadsheets/d/1xyYbHxqqhIzyLSaL2UUND38EUP5CPvu2KurOmY77YWQ/edit#gid=0)!
 
 
-Tester
-
-Kravnr	Testfall	Indata	Utfall	Godkänt datum	Testare
-
-
 ### Uppföljning av iterationen
 Antal issues avklarade: 
 
