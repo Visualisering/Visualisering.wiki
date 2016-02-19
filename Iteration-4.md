@@ -31,6 +31,9 @@ Kravnr	Testfall	Indata	Utfall	Godkänt datum	Testare
 
 ### Uppföljning av iterationen
 Antal issues avklarade: 
+
 Vilka issues flyttas fram till nästa iteration:  
+
 Total tid för iterationen:
+
 Total tid lagd i projektet:
