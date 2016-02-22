@@ -16,7 +16,7 @@
 
 ### [Mjukvaruarkitektur](https://github.com/Visualisering/Visualisering/wiki/Mjukvaruarkitektur)
 
-### Iterationsplan
+### Iterationsplaner
 * [Iteration 1 (Inception)] (https://github.com/Visualisering/Visualisering/wiki/Iteration-1)
 * [Iteration 2 (Inception)] (https://github.com/Visualisering/Visualisering/wiki/Iteration-2)
 * [Iteration 3 (Elaboration)] (https://github.com/Visualisering/Visualisering/wiki/Iteration-3)
