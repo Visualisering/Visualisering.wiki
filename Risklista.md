@@ -9,7 +9,7 @@
 | 3  | 4 | Arkitekturell spretighet | 1 | 3 |
 
 
-## 1. Github API koppling. P5
+## 1. Github API koppling.
 
 ### Bevakningsstrategi
 Tekniskt-ansvarig säkerställer att en Api nyckel skapas.
@@ -18,7 +18,7 @@ Går ej att minska konsekvens, vital del av projektet.
 ### Sannolikhetsstrategi
 Undersöka möjligheterna till att få tillgång till apit.
 
-## 2. Visualisering P 20
+## 2. Visualisering
 
 ### Beskrivning 
 Hur skall datan visualiseras? Vilka verktyg skall användas?
@@ -34,7 +34,7 @@ Går ej att minska konsekvens, vital del av projektet.
 Genom att tidigt i projektet undersöka ramverk och verktyg för visualisering kan sannolikheten  förminskas.
 
 
-## 3. Otydlig uppgiftsfördelning. P 16
+## 3. Otydlig uppgiftsfördelning.
 
 ### Beskrivning
 Om alla inblandade inte tidigt vet vad var och en skall göra kan mycket tid gå till spillo, vilket kan s kada det slutgiltiga resultatet mycket.
@@ -49,7 +49,7 @@ Specificera allas uppgifter så tydligt som möjligt.
 Se ovan.
 
 
-## 4. Arkitekturell spretighet. P 9
+## 4. Arkitekturell spretighet.
 
 ### Beskrivning 
 Då systemet har som baskrav att vara modulärt krävs en genensam strategi för att hantera intergrationen  av systemets olika moduler.
@@ -65,7 +65,7 @@ Ett system som inte håller ihop och på så sätt blir instabilt och svårt att
 Genom diskussion om arkitektur, agilt arbete och lintning.
 
 
-## 5. Konflikter inom gruppen. P8
+## 5. Konflikter inom gruppen.
  
 
 ### Beskrivning
