@@ -16,6 +16,8 @@
 
 ### [Mjukvaruarkitektur](https://github.com/Visualisering/Visualisering/wiki/Mjukvaruarkitektur)
 
+### [Länk till applikation](iviz.herokuapp.com)
+
 ### Iterationsplaner
 * [Iteration 1 (Inception)] (https://github.com/Visualisering/Visualisering/wiki/Iteration-1)
 * [Iteration 2 (Inception)] (https://github.com/Visualisering/Visualisering/wiki/Iteration-2)
