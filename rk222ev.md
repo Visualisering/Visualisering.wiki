@@ -116,7 +116,7 @@ Vi upplever därför risken som i det närmaste obefintlig.
 
 ## 9 Dokumentation tar all projekttid
 
-## Beskrivning
+### Beskrivning
 All tid som läggs på projektet går åt till att generera dokumentation/rapporter/redovisningar vilket medför
 att mindre tid går till att producera kod.
 
