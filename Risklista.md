@@ -10,7 +10,6 @@
 | 4 | 5 | Konflikter inom gruppen | 1 | 4 |
 
 
-
 ## 1. Github API koppling.
 
 ### Bevakningsstrategi
@@ -107,7 +106,7 @@ Då det även är möjligt att i efterhand redigera commit historiken för att �
 som försumbar.
 
 
-## 8  Kundkontakt
+## 8. Kundkontakt
 
 ### Beskrivning
 Kund slutar att vara kontaktbar varför arbete avstannar pågrund av bristande information.
@@ -116,7 +115,7 @@ Kund slutar att vara kontaktbar varför arbete avstannar pågrund av bristande i
 Kunden är seriös och investerad i produkten. Vidare så rör sig projektmedlemmar dagligen på kundens arbetsplats.
 Vi upplever därför risken som i det närmaste obefintlig.
 
-## 9 Dokumentation tar all projekttid
+## 9. Dokumentation tar all projekttid
 
 ### Beskrivning
 All tid som läggs på projektet går åt till att generera dokumentation/rapporter/redovisningar vilket medför
