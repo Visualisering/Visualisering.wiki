@@ -2,7 +2,7 @@
 
 | Prioritet | ID | Namn | S | K | 
 |-----------|----|------|---|---|
-| 25 | 9 | Dokumentation tar all projekttid | 5 | 25 |
+| 50 | 9 | Dokumentation tar all projekttid | 5 | 10 |
 | 15 | 1 | Visualisering | 3 | 5 |
 | 10 | 6 | Leverera applikationen till kund i korrekt miljö. | 1 | 10 |
 | 10 | 8 |  Kundkontakt | 1 | 10 |
