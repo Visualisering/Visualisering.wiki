@@ -36,14 +36,14 @@ Budget : 500 kr
 Handledarresurs: 1h per vecka.  
 Projektmedarbetare resurser, totalt 1080 timmar fördelat på 6 faser:  
 
-| Projektfas | Resurser |
+| Projektfas | Resurser |Använd tid|
 |-----------|----|------|
-|Uppstart |120 h |
-|Inception |240 h |
-|Elaboration |240 h |
-|Construction |360 h |
-|Transition |120 h |
-|Avslut |120 h |
+|Uppstart |120 h |49,8 h|
+|Inception |240 h |93,75 h|
+|Elaboration |240 h ||
+|Construction |360 h ||
+|Transition |120 h ||
+|Avslut |120 h ||
 
 Verktyg:   
 API från kund där datat består av studenternas användarnamn och plats de befinner sig på. 
