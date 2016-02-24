@@ -1,5 +1,3 @@
-#### Arbete pågår. Dokumentet är ännu inte godkänt
-
 ## Övergripande
 
 Projektet innebär två separata delprojekt. Ett för backend och ett för frontend. Detta för att underlätta arbetet med att bygga modulära och anpassningsbara system.
