@@ -2,11 +2,13 @@
 
 | Prioritet | ID | Namn | S | K | 
 |-----------|----|------|---|---|
+| 25 | 9 | Dokumentation tar all projekttid | 5 | 25 |
 | 15 | 1 | Visualisering | 3 | 5 |
-| 8 | 3 | Otydlig uppgiftsfördelning | 2 | 4 |
-| 5  | 1 | Github API koppling | 1 | 5 |
-| 4  | 5 | Konflikter inom gruppen | 1 | 4 |
-| 3  | 4 | Arkitekturell spretighet | 1 | 3 |
+| 10 | 6 | Leverera applikationen till kund i korrekt miljö. | 1 | 10 |
+| 10 | 8 |  Kundkontakt | 1 | 10 |
+| 5 | 1 | Github API koppling | 1 | 5 |
+| 4 | 5 | Konflikter inom gruppen | 1 | 4 |
+
 
 
 ## 1. Github API koppling.
@@ -79,3 +81,45 @@ Projektledare ansvarar för att hålla ihop gruppen och vara vaksam på olösta 
 
 ### Sannolikhetsstrategi
 Genom diskussion
+
+## 6 Leverera applikationen till kund i korrekt miljö.
+
+### Beskrivning
+Kunden kanske är oförmögen att installera och köra igång en node app.
+
+### Sammanfattning
+Kunden har mycket erfarenhet kring node och driftsättning av denna. Även generell datavetenskaplig kunskap
+hos kund är mycket hög. Därför anses denna risk som undanröjd.
+
+## 7. Felaktig versionshantering
+
+### Beskrivning
+Medlemmar i projektet följer inte uppsatt arbetsflöde för versionshantering.
+
+### Bevakningsstrategi
+All kod går via pull requests.
+
+### Strategier
+Då risken endast medför att commit historiken blir oordnad anses konsekvensen som väldigt liten.
+Då det även är möjligt att i efterhand redigera commit historiken för att öka strukturen så anses risken 
+som försumbar.
+
+
+## 8  Kundkontakt
+
+### Beskrivning
+Kund slutar att vara kontaktbar varför arbete avstannar pågrund av bristande information.
+
+### Sammanfattning
+Kunden är seriös och investerad i produkten. Vidare så rör sig projektmedlemmar dagligen på kundens arbetsplats.
+Vi upplever därför risken som i det närmaste obefintlig.
+
+## 9 Dokumentation tar all projekttid
+
+## Beskrivning
+All tid som läggs på projektet går åt till att generera dokumentation/rapporter/redovisningar vilket medför
+att mindre tid går till att producera kod.
+
+### Sammanfattning 
+Då dokumentationen är ett krav för att klara kursen så får vi helt enkelt köpa att det just nu går
+åt extremt mycket tid till dokumentation som kanske inte känns värdeskapande i just detta projekt.
