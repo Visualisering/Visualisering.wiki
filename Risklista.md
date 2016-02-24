@@ -23,11 +23,13 @@ Undersöka möjligheterna till att få tillgång till apit.
 ## 2. Visualisering
 
 ### Beskrivning 
-Hur skall datan visualiseras? Vilka verktyg skall användas?
+Då vi alla inom projektet ser oss själva som backend utvecklare (men undantag för en person) så är vår kunskap kring visualisering av flashiga och futuristiska saker ganska begränsad. 
+Risken är att våra begränsade kunskaper inte tillåter oss att skapa visualiseringar för att tillfredsställa vår kund.
 
 
 ### Bevakningsstrategi:
 Tekniskt-ansvarig säkerställer att ramverk och verktyg undersöks i ett tidigt projektskede.
+Leverans av system varje vecka för att kunden ska få lämna input på vad vi har tagit fram samt peka visualiseringarna i rätt riktning.
 
 ### Konsekvensstrategi
 Går ej att minska konsekvens, vital del av projektet.
