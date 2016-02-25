@@ -24,6 +24,7 @@
 |4|13|Rendera position på jordglob|lat + long|jordgloben plottar ut positionerna på någorlunda rätt plats| | |
 |4|14|Position blir svagare ju äldre commit är|timestamp|äldre commits är svagare än nyare| | |
 |5|15|Potentiellt skadlig kod oskadligörs|commitkod|"escapad" kod som inte körs| | |
+| Funktionellt 4  |17|Applikationen ska kunna köras på en skärm under längre tid utan omstart. | | | | |
 
 ### Övergripande
 | Kravnr | TestId | Testfall | Indata | Utfall | Godkänt datum |Testare|
