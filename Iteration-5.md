@@ -32,3 +32,4 @@ Total tid lagd i projektet:
 
 | Kravnr | Testfall | Indata | Utfall | Godkänt datum |Testare|
 |----|----------------------|---------|-----------|--------|---------|
+| funktionellt 4 | 17 |  | Pass | 25/2 2016 | Robin |
