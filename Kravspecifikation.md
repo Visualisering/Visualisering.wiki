@@ -29,6 +29,7 @@
 1. Lättillgängligt - Funka på webbläsare/större skärmar (viss responsivitet)
 2. Man ska kunna välja vilka visualiseringar som ska användas, tex vilken Github-data som ska visualiseras
 3. Eventuellt använda api:er från andra tjänster som Linnéuniversitetet utnyttjar, tex slack
+4. Kunna köras under lång tid utan omstart
 
 ### Baskrav
 
