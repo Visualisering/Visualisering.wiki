@@ -2,12 +2,11 @@
 
 | Prioritet | ID | Namn | S | K | 
 |-----------|----|------|---|---|
-| 50 | 9 | Dokumentation tar all projekttid | 5 | 10 |
 | 15 | 1 | Visualisering | 3 | 5 |
+| 15 | 3 | Otydlig uppgiftsfördelning. | 4 | 5 |
+| 12 | 5 | Konflikter inom gruppen | 3 | 4 |
 | 10 | 6 | Leverera applikationen till kund i korrekt miljö. | 1 | 10 |
 | 10 | 8 |  Kundkontakt | 1 | 10 |
-| 5 | 1 | Github API koppling | 1 | 5 |
-| 4 | 5 | Konflikter inom gruppen | 1 | 4 |
 
 
 ## 1. Github API koppling.
@@ -40,7 +39,7 @@ Genom att tidigt i projektet undersöka ramverk och verktyg för visualisering k
 ## 3. Otydlig uppgiftsfördelning.
 
 ### Beskrivning
-Om alla inblandade inte tidigt vet vad var och en skall göra kan mycket tid gå till spillo, vilket kan s kada det slutgiltiga resultatet mycket.
+Om alla inblandade inte tidigt vet vad var och en skall göra kan mycket tid gå till spillo, vilket kan skada det slutgiltiga resultatet mycket.
 
 ### Bevakningsstrategi
 Projektledare tar fram en tydlig kanal för uppgiftsfördelning.
