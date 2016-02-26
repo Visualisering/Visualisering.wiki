@@ -32,4 +32,5 @@ Total tid lagd i projektet:
 
 | Kravnr | Testfall | Testmetod | Indata | Utfall | Godkänt datum |Testare|
 |----|----------------------|---|---------|-----------|--------|---------|
-| funktionellt 4 | 17 |  | Pass | 25/2 2016 | Robin |
+| funktionellt 4 | 17 |  | |Pass | 25/2 2016 | Robin |
+|1| 5| angett endpoint url i organisationens webhook settings |Skapat en testurl med ngrok, pushar till organisationen, loggar ut resultatet |Commit postas till applikationen i realtid | 25/2 2016 | JS |
