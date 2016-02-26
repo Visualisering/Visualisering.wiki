@@ -21,9 +21,9 @@ Tidsrapportera [här] (https://docs.google.com/spreadsheets/d/1xyYbHxqqhIzyLSaL2
 
 ### Tester iteration 3
 
-| Kravnr | Testfall | Indata | Utfall | Godkänt datum |Testare|
-|----|----------------------|---------|-----------|--------|---------|
-|1|1,2,3,4 Flödet hämta studenter, hämta position, spara som user objekt|Jsonfil med studenter|Jsonfil med users|12/2|JS |
-|1|1,2,3,4 Skapa user objekt|anv namn, stad, position|Validerat user objekt|11/2|JS |
-|1|1,2,3,4 Läsa studenter från fil|Json-fil|4 objekt|11/2|JS |
-|1|9 Skapa websockets|Json-objekt med lat/long|200 response|11/2|AI|
+| Kravnr | Testfall | Testmetod | Indata | Utfall | Godkänt datum |Testare|
+|----|----------------------|----|---------|-----------|--------|---------|
+|1|1,2,3,4 Flödet hämta studenter, hämta position, spara som user objekt|Integrationstest|Jsonfil med studenter|Jsonfil med users|12/2|JS |
+|1|1,2,3,4 Skapa user objekt|enhetstest|anv namn, stad, position|Validerat user objekt|11/2|JS |
+|1|1,2,3,4 Läsa studenter från fil|enhetstest|Json-fil|4 objekt|11/2|JS |
+|1|9 Skapa websockets|enhetstest, integrationstest|Json-objekt med lat/long|200 response|11/2|AI|
