@@ -1,5 +1,8 @@
 # Iteration 6
 ##Huvudmål för iterationen:
+Koppla dataflöde från github till websockets.
+Koppla websockets till frontend.
+Jobba med vyer.
 
 
 ##Sprint-backlog
