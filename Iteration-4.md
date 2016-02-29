@@ -36,7 +36,7 @@ https://github.com/Visualisering/Visualisering-frontend/issues/9
 https://github.com/Visualisering/Visualisering-backend/issues/24
 
 
-Total tid för iterationen:
+Total tid för iterationen: 83,25
 
 Total tid lagd i projektet:
 
@@ -48,6 +48,5 @@ Total tid lagd i projektet:
 |1|6 Validera Commit objekt|enhetstest|En User, timestamp, code |Error: saknar organtisation|17/2|JS |
 |1|6 Validera Commit objekt|enhetstest|En User, timestamp, organisation|Error: saknar code|17/2|JS |
 |1|6 Validera Commit objekt|enhetstest|En User av typen string|Error: User ska vara av typen objekt|17/2|JS |
-
 
 
