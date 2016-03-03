@@ -1,5 +1,3 @@
-## How to add a new datasource
-
 3/3 - 2016
 
 ### Your new service
