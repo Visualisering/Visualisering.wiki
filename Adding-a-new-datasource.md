@@ -1,5 +1,3 @@
-3/3 - 2016
-
 ### Your new service
 
 The system uses services to handle local and external datasources. Each service is responsible for
