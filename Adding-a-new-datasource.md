@@ -53,10 +53,10 @@ Object.assign will combine currentState and our processorData to the new object 
 
 ```js
 case "ADD_MY_DATA":
-  return Object.assign( {}, currentState, { commits: action.processorData });
+  return Object.assign( {}, currentState, { PART_OF_STATE_YOU_WANT_TO_UPDATE: action.processorData });
 ```
 
-Once the state tree has been updated our subscriper will be informed and the new state will be broadcast
+Once the state tree has been updated our subscriber will be informed and the new state will be broadcast
 to all clients connected via websockets.
 
 Your data is now on the client!
