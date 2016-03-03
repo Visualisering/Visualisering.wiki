@@ -18,7 +18,7 @@
 
 ### [Länk till applikation](http://iviz.herokuapp.com)
 
-### [Howtos](https://github.com/Visualisering/Visualisering/wiki/Howtos)
+### [Howto](https://github.com/Visualisering/Visualisering/wiki/Howtos)
 
 ### Iterationsplaner
 * [Iteration 1 (Inception)] (https://github.com/Visualisering/Visualisering/wiki/Iteration-1)
