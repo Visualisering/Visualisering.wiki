@@ -48,7 +48,7 @@ Since our data is immutable we never alter any data. We only create new objects.
 unexpected behaviour and to keep a nice immutable oneway dataflow.
 
 So using the same string constant we created in our action we add a new case where we will update the
-state tree by using [Object.assign](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/ Object/assign).
+state tree by using [Object.assign](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/assign).
 Object.assign will combine currentState and our processorData to the new object and return this new state.
 
 ```js
