@@ -9,7 +9,7 @@ a object.
 Consider a caching solution if the the same information is used frequently or in any other way
 needed. At the moment a simple caching solution could be to dump the object to a file, adding
 a timestamp to keep track of how stale the data is.
-Should a more advanced and perfomant solution be required raise the issue and it will be
+Should a more advanced and performant solution be required raise the issue and it will be
 discussed.
 
 
@@ -17,25 +17,25 @@ discussed.
 
 The next step is to actually use the service and the data it collects. For this purpose we use something
 that we call dataprocessors. Simply put they collect data using the services, process the data and
-combines it to something thats useful for the client.
+combine it to something thats useful for the client.
 
 The processor is expected to return a promise and once resolved to return a object with the relevant data.
 
-### Push data to the client
+### Update the state
 
 The system uses the Redux patten/library for handling data and state. So now that have some new data
-we need to update our state tree with this new information. This is done by dispatching a action
+we need to update our state tree with this new information. This is done by dispatching an action
 to the datastore. The following code collects data from a processor and once the promise has been
 resolved dispatches the correct action.
 
-```js
+```javascript
 myProcessor.getData()
            .then(processorData => store.dispatch(actions.myAction(processorData)));
  ```
 
-For this to work we first need to write myAction.
+For this to work we first need to write the action myAction.
 This is done in src/store/actions.js.
-Here we connect a string constant, naming the correct reducer to data we want to use.
+Here we create a object with a string constant specifying which reducer and the data we want our reducer to operate on.
 
 ```js
 myAction(processorData) {
@@ -56,7 +56,13 @@ case "ADD_MY_DATA":
   return Object.assign( {}, currentState, { PART_OF_STATE_YOU_WANT_TO_UPDATE: action.processorData });
 ```
 
-Once the state tree has been updated our subscriber will be informed and the new state will be broadcast
+Now the new data has been added to the state tree.
+
+### Sending data to the client
+
+Once the state tree has been updated a subscriber will be informed and the new state will be broadcast
 to all clients connected via websockets.
 
 Your data is now on the client!
+
+The client is also capable of requesting a subset of the state tree by sending an action via websockets. But that will be another howto.
