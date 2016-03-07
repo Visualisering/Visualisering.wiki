@@ -28,7 +28,7 @@
 * [Iteration 5 (Construction)] (https://github.com/Visualisering/Visualisering/wiki/Iteration-5)
 * Iteration 6 (Construction)
 * Iteration 7 (Construction)
-* Iteration 7 (Transition)
+* Iteration 8 (Transition)
 * Avslut
 
 ### [Tidrapport] (https://docs.google.com/spreadsheets/d/1xyYbHxqqhIzyLSaL2UUND38EUP5CPvu2KurOmY77YWQ/edit#gid=0)
