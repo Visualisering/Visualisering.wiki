@@ -27,7 +27,7 @@
 * [Iteration 4 (Elaboration)] (https://github.com/Visualisering/Visualisering/wiki/Iteration-4)
 * [Iteration 5 (Construction)] (https://github.com/Visualisering/Visualisering/wiki/Iteration-5)
 * [Iteration 6 (Construction)] (https://github.com/Visualisering/Visualisering/wiki/Iteration-6)
-* Iteration 7 (Construction)
+* [Iteration 7 (Construction)](https://github.com/Visualisering/Visualisering/wiki/Iteration-7)
 * Iteration 8 (Transition)
 * Avslut
 
