@@ -18,7 +18,7 @@
 
 
 ### Länkar till applikationen
-- [Länk till Matrix visualisering](http://iviz.herokuapp.com-matrix)
+- [Länk till Matrix visualisering](http://iviz.herokuapp.com/matrix)
 - [Länk till Crawl visualisering](http://iviz.herokuapp.com/crawl)
 - [Länk till Earth visualisering](http://iviz.herokuapp.com/earth)
 
