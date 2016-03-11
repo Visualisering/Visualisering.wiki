@@ -16,7 +16,11 @@
 
 ### [Mjukvaruarkitektur](https://github.com/Visualisering/Visualisering/wiki/Mjukvaruarkitektur)
 
-### [Länk till applikation](http://iviz.herokuapp.com)
+
+### Länkar till applikationen
+- [Länk till Matrix visualisering](http://iviz.herokuapp.com-matrix)
+- [Länk till Crawl visualisering](http://iviz.herokuapp.com/crawl)
+- [Länk till Earth visualisering](http://iviz.herokuapp.com/earth)
 
 ### [Howto](https://github.com/Visualisering/Visualisering/wiki/Howtos)
 
