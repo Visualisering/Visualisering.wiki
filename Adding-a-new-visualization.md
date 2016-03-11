@@ -71,7 +71,7 @@ Import your component and add an entry under the Route element.
 <Route path="mycomponent" component={MyComponentPage} />
 ```
 
-Will create a route at http://url-to-app/mycomponent
+Will create a route at http://url-to-app/#/mycomponent
 
 The wrapper component is used to facilitate routing.
 Beneath is a complete example with a specified index and a custom route.
