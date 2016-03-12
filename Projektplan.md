@@ -27,7 +27,7 @@ Alla som stiger ur hissen på våning 4 ska känna att det här är en instituti
 * Bidra till en stimulerande och inspirerande arbetsplats för lärare, studenter, forskare och doktorander.  
 * Stärka vår erfarenhet av att arbeta som en riktigt projektgrupp.  
 * Lära oss versionshantering med flera parter inblandade.  
-* Skapa ett modulbaserat open source-projekt andra kan inspireras av och bidra till.  
+* Skapa open source-projekt med javascript moduler som andra kan inspireras av och bidra till.  
 * Genomföra ett projekt vi kan vara stolta över och lägga till våra cv:n.  
 * Lära oss nya tekniker och publicera applikationen på en för oss ny plattform.  
 
@@ -46,8 +46,8 @@ Projektmedarbetare resurser, totalt 1080 timmar fördelat på 6 faser:
 |Avslut |120 h ||
 
 Verktyg:   
-API från kund där datat består av studenternas användarnamn och plats de befinner sig på. 
-Öppet API från t ex Github och Slack.
+Fil från kund där datat består av studenternas användarnamn och plats de befinner sig på. 
+Öppet API från t ex Github.
 Discord för röstkommunikation.
 Basecamp för projekthantering och textkommunikation.
 Git för versionshantering.
@@ -57,7 +57,7 @@ Tidsplan finns här:
 https://docs.google.com/spreadsheets/d/1B3mb78qvBtbWP3Z_c9p-Du-8lQpn1VKgfP1tcIbREmk/edit#gid=0
 
 **Tekniker**  
-Applikationen skall byggas helt i Javascript, med React och redux på frontend och node som backend. På serversidan hämtas och bearbetas data från olika källor så som GitHub, vilket senare sänds via websockets till frontenden som då visualiserar denna data på flertalet sätt. Utvecklingen skall i så stor mån som möjligt genomföras testdrivet (Mocha och expect.js används för testerna) och all kod skall lintas med ESLint (med en av gruppen bestämd konfigurationsfil). 
+Applikationen skall byggas helt i Javascript, med React och redux på frontend och node som backend. På serversidan hämtas och bearbetas data från GitHub, vilket senare sänds via websockets till frontenden som då visualiserar denna data på flertalet sätt. Utvecklingen skall i så stor mån som möjligt genomföras testdrivet (Mocha och expect.js används för testerna) och all kod skall lintas med ESLint (med en av gruppen bestämd konfigurationsfil). 
 
 **Kommunikationsplan**  
 Internt:  
@@ -75,12 +75,12 @@ Backlog förs som Github issues och utgår från projektkraven. Alla medlemmar i
 
 [Versionshantering sker genom Github och enligt följande mönster.](https://public.3.basecamp.com/p/qTqb7P4z9D5Cx4ELWs6MN3DS)
 
-Applikationen byggs genom testdriven utveckling och enskilda projektmedlemmar ansvarar för att testa sin egen kod. Travis säkerställer att ingen kod kan commitas till Github om testerna inte går igenom.
+Applikationen byggs så långt det är möjligt genom testdriven utveckling och enskilda projektmedlemmar ansvarar för att testa sin egen kod. Travis säkerställer att ingen kod kan commitas till Github om testerna inte går igenom.
 
 Arbetsfördelning och hur projektet framskrider diskuteras vid dagliga morgonmöten kl 10. Kunden uppdateras med delleveranser fredagar 9.15. Veckosammanställning kl 15.00 fredagar.
 
 Programmeringen fördelas enligt följande  
 Backend: Johanna Cornejo, Anna Iosif och Johanna Szepanski  
-Frontend: Mattias Wikström, Sonny Kjellberg och Anna Iosif  
-Flexibel resurs: Robin Karlsson  
+Frontend: Mattias Wikström, Sonny Kjellberg
+Flexibel resurs: Robin Karlsson, Anna Iosif
 
