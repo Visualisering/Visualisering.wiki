@@ -29,3 +29,10 @@ Total tid lagd i projektet:
 
 | Kravnr | Testfall | Testmetod | Indata | Utfall | Godkänt datum |Testare|
 |----|----------------------|---|---------|-----------|--------|---------|
+| funktionellt 4 | 17 |  | |Pass | 25/2 2016 | Robin |
+|| | automatiserat test, kör npm test |en existerande students användarnamn|returnerar studentens stad| 8/3 2016 | AI |
+|| | automatiserat test, kör npm test |en stad|returnerar latitud och longitud för den staden| 7/3 2016 | AI |
+|| | automatiserat test, kör npm test |en icke existerande students användarnamn|returnerar defaultvärde från settingsfilen| 7/3 2016 | JS |
+|| | automatiserat test, kör npm test |en icke existerande stad|returnerar defaultvärde från settingsfilen| 8/3 2016 | JS |
+|| | automatiserat test, kör npm test |getrequest till github api med repoägare och reponamn|ska returnera ett object med all commits från det specifika repot| 9/3 2016 | JLC |
+|| | automatiserat test, kör npm test |getrequest till github api med repoägare och reponamn shanummer|ska returnera ett object information om en specifik commit| 9/3 2016 | JLC |
