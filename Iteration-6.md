@@ -29,7 +29,6 @@ Total tid lagd i projektet:
 
 | Kravnr | Testfall | Testmetod | Indata | Utfall | Godkänt datum |Testare|
 |----|----------------------|---|---------|-----------|--------|---------|
-| funktionellt 4 | 17 |  | |Pass | 25/2 2016 | Robin |
 |1|1-4 | automatiserat test, kör npm test |en existerande students användarnamn|returnerar studentens stad| 8/3 2016 | AI |
 |1|1-4 | automatiserat test, kör npm test |en stad|returnerar latitud och longitud för den staden| 7/3 2016 | AI |
 |1|1-4 | automatiserat test, kör npm test |en icke existerande students användarnamn|returnerar defaultvärde från settingsfilen| 7/3 2016 | JS |
