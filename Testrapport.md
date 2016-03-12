@@ -2,6 +2,8 @@
 
 ##Testfall
 
+###Detta är en sammanställning av hela testsviten. Tanken är att denna sammanställs i slutet av projekttiden. Under varje iteration finns de löpande utförda testerna som ligger till grund för sammanställningen.
+
 ### Backend
 | Kravnr | TestId | Testfall | Indata | Utfall | Godkänt datum |Testare|
 |----|-----|----------------------|---------|-----------|--------|---------|
