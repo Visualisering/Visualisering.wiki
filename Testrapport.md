@@ -9,9 +9,9 @@
 |----|-----|------|----------------------|---------|-----------|--------|---------|
 |1|1|Metoden ska returnera en stad om studenten finns|automatiserat, kör npm test |en existerande student, JSON-fil med studenter|en stad returneras|11/2, 8/3 |JS, AI|
 |1|2|Metoden ska returnera en default stad om studenten inte finns| automatiserat, kör npm test|en icke existerande student, JSON-fil med studenter|default stad returneras|7/3 | JS|
-|1|3|Metoden ska returnera lat och long från openstreetmap API |automatiserat, kör npm test |url till OSM + stad|positionsobjekt med lat och long|4/2 | |
+|1|3|Metoden ska returnera lat och long från openstreetmap API |automatiserat, kör npm test |url till OSM + stad|positionsobjekt med lat och long|4/2, 7/3 | AI, AI|
 |1|4|Metoden ska returnera en default lat och long om värdena från openstreetmap inte är korrekta|automatiserat, kör npm test |en icke existerande stad, JSON-fil med städer|default lat och long returneras| 8/3| JS|
-|1|5|Endpoint Github commits| |url + studentens användarnamn|data i form av commits per användarnamn| |
+|1|5|Getrequest tmot github api ska returnera data från commits| automatiserat, kör npm test|url + reponamn + användarnamn , repon fördefinierade i repos.json|data i form av commits per repo| |
 |1|6|Validera commitdata| |respons från ovanstående testfall|varje commit ska ha timestamp och url till commitad fil| |
 |1|7|Plocka ut kod från commits| |url från ovanstående testfall|data i form av kod| |
 |1|8|Spara data i ett commitobject| |url från ovanstående testfall|egenskaper: lat, long, kod, timestamp| |
