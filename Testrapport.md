@@ -16,10 +16,9 @@
 |2|7|Skicka data till klient med websockets vit githubgetrequest|Att sockets skickar data testas med ett browser plugin|socket.io|klienten får ny data varje gång servern startas om eller vid ett shemalagt event|11/2 | AI|
 |2|18|Skicka data till klient med websockets vid webhook event|Att sockets skickar data testas med ett browser plugin|socket.io + en manuell push till repo i organisationen, organistationen måste ha en aktiv webhook|klienten får ny data varje gång webhooken skickar en post till endpoint /commit|3/3 | AI|
 |1|19|Github webhook skickar post till endpoint /commit när det pushas till ett repo i organisationen|en temporärt publicerad app med hjälp av ngrok, console.log vid endpoint|manuell push till aktuell organisation |data med information om pushen i realtid|25/2 | JS|
-|2|20|Redux statetree uppdateras vid en post från gihut webhook|console.log(action) i app.js|manuell push till aktuell organisation, aktiv webhook|data med information om pushen i realtid|2/3 | JS, AI, JLC|
-|2|21|Redux statetree uppdateras vid en get request till github|console.log(action) i app.js|starta om servern|2/3 | JS, AI, JLC|
-|2|22|Redux statetree innehåller upp till 100 senaste commits och är sorterade efter timestamp|console.log|starta om servern|4/3 |AI|
-
+|2|20|Redux statetree uppdateras vid en post från gihut webhook|console.log(action) i app.js|manuell push till aktuell organisation, aktiv webhook|data med information om pushen i realtid| Array med positioner array med commits|2/3 | JS, AI, JLC |
+|2|21|Redux statetree uppdateras vid en get request till github|console.log(action) i app.js|starta om servern| Array med positioner array med commits|2/3 | JS, AI, JLC|
+|2|22|Redux statetree innehåller upp till 100 senaste commits och är sorterade efter timestamp|console.log|starta om servern|Pass |4/3 |AI|
 
 ### Frontend
 | Kravnr | TestId | Testfall | Testmetod | Indata | Utfall | Godkänt datum |Testare|
