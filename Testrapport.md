@@ -11,11 +11,11 @@
 |1|2|Metoden ska returnera en default stad om studenten inte finns| automatiserat, kör npm test|en icke existerande student, JSON-fil med studenter|default stad returneras|7/3 | JS|
 |1|3|Metoden ska returnera lat och long från openstreetmap API |automatiserat, kör npm test |url till OSM + stad|positionsobjekt med lat och long|4/2, 7/3 | AI, AI|
 |1|4|Metoden ska returnera en default lat och long om värdena från openstreetmap inte är korrekta|automatiserat, kör npm test |en icke existerande stad, JSON-fil med städer|default lat och long returneras| 8/3| JS|
-|1|5|Getrequest mot github api ska returnera data från commits| automatiserat, kör npm test|url + reponamn + användarnamn , repon fördefinierade i repos.json|data i form av commits per repo| 29/2|JLC|
-|1|6|Validera commitdata| |respons från ovanstående testfall|varje commit ska ha timestamp och url till commitad fil| |
+|1|5|Getrequest mot github api ska returnera data från commits| automatiserat, kör npm test|url + reponamn + användarnamn , repon fördefinierade i repos.json|varje commit har timestamp, comitter, message, comitted files| 29/2, 9/3|JLC, JLC|
+|1|6|Getrequest mot github api ska returnera kod från specifik commit|automatiserat, kör npm test |url + filnamn|kod från ändrad fil i commit som en base64 sträng|9/3| JLC|
 |1|7|Plocka ut kod från commits| |url från ovanstående testfall|data i form av kod| |
-|1|8|Spara data i ett commitobject| |url från ovanstående testfall|egenskaper: lat, long, kod, timestamp| |
-|2|9|Pusha data till klient| |socket.io|klienten får data med jämna intervall| |
+|2|8|Skicka data till klient med websockets vit githubgetrequest|Att sockets skickar data testas med ett browser plugin|socket.io|klienten får ny data varje gång servern startas om eller vid ett shemalagt event|11/2 | AI|
+|2|17|Skicka data till klient med websockets vid webhook event|Att sockets skickar data testas med ett browser plugin|socket.io + en manuell push till repo i organisationen, organistationen måste ha en aktiv webhook|klienten får ny data varje gång webhooken skickar en post till endpoint /commit|11/2 | AI|
 
 ### Frontend
 | Kravnr | TestId | Testfall | Testmetod | Indata | Utfall | Godkänt datum |Testare|
