@@ -29,3 +29,4 @@ Total tid lagd i projektet:
 
 | Kravnr | Testfall | Testmetod | Indata | Utfall | Godkänt datum |Testare|
 |----|----------------------|---|---------|-----------|--------|---------|
+|1|5|Getrequest mot github api ska returnera data från commits|automatiserat, kör npm test|url + reponamn + användarnamn , repon fördefinierade i repos.json|data i form av commits per repo|29/2 | JLC|
