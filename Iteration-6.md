@@ -30,3 +30,4 @@ Total tid lagd i projektet:
 | Kravnr | Testfall | Testmetod | Indata | Utfall | Godkänt datum |Testare|
 |----|----------------------|---|---------|-----------|--------|---------|
 |1|5|Getrequest mot github api ska returnera data från commits|automatiserat, kör npm test|url + reponamn + användarnamn , repon fördefinierade i repos.json|data i form av commits per repo|29/2 | JLC|
+|2|17|Skicka data till klient med websockets vid webhook event|Att sockets skickar data testas med ett browser plugin|socket.io + en manuell push till repo i organisationen, organistationen måste ha en aktiv webhook|klienten får ny data varje gång webhooken skickar en post till endpoint /commit|3/3 | AI|
