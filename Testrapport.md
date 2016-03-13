@@ -27,10 +27,13 @@
 |3|10|Ta emot data från servern| |socket.io|data uppdateras med jämna intervall| | |
 |3|11|Ta emot data från servern| |socket.io|data innehåller tillräckligt många commits| | |
 |5|12|Plocka ut lat och long| |data från server|data innehåller lat och long och att de är i giltigt format| | |
-|4|13|Rendera position på jordglob| |lat + long|jordgloben plottar ut positionerna på någorlunda rätt plats| | |
-|4|14|Position blir svagare ju äldre commit är| |timestamp|äldre commits är svagare än nyare| | |
+|4|13|Rendera position på jordglob|användartest|lat + long|jordgloben plottar ut positionerna på någorlunda rätt plats|4/2|RK|
+|4|14|Position blir svagare ju äldre commit är|användartest|timestamp|äldre commits är svagare än nyare|4/2 |RK|
 |5|15|Potentiellt skadlig kod oskadligörs| |commitkod|"escapad" kod som inte körs| | |
 | Funktionellt 4  |17|Applikationen ska kunna köras på en skärm under längre tid utan omstart. | | | | | |
+
+
+
 
 ### Övergripande
 | Kravnr | TestId | Testfall | Indata | Utfall | Godkänt datum |Testare|
