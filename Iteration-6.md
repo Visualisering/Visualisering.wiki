@@ -27,3 +27,5 @@ Total tid för iterationen:
 
 Total tid lagd i projektet:
 
+| Kravnr | Testfall | Testmetod | Indata | Utfall | Godkänt datum |Testare|
+|----|----------------------|---|---------|-----------|--------|---------|
