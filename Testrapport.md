@@ -19,6 +19,7 @@
 |1|18|Github webhook skickar post till endpoint /commit när det pushas till ett repo i organisationen|en temporärt publicerad app med hjälp av ngrok, console.log vid endpoint|manuell push till aktuell organisation |data med information om pushen i realtid|25/2 | JS|
 |2|19|Redux statetree uppdateras vid en post från gihut webhook|console.log(action) i app.js|manuell push till aktuell organisation, aktiv webhook|data med information om pushen i realtid|2/3 | JS, AI, JLC|
 |2|20|Redux statetree uppdateras vid en get request till github|console.log(action) i app.js|starta om servern|2/3 | JS, AI, JLC|
+|2|21|Redux statetree innehåller upp till 100 senaste commits och är sorterade efter timestamp|console.log|starta om servern|4/3 |AI|
 
 
 ### Frontend
