@@ -15,7 +15,9 @@
 |1|6|Getrequest mot github api ska returnera kod från specifik commit|automatiserat, kör npm test |url + filnamn|kod från ändrad fil i commit som en base64 sträng|9/3| JLC|
 |1|7|Plocka ut kod från commits| |url från ovanstående testfall|data i form av kod| |
 |2|8|Skicka data till klient med websockets vit githubgetrequest|Att sockets skickar data testas med ett browser plugin|socket.io|klienten får ny data varje gång servern startas om eller vid ett shemalagt event|11/2 | AI|
-|2|17|Skicka data till klient med websockets vid webhook event|Att sockets skickar data testas med ett browser plugin|socket.io + en manuell push till repo i organisationen, organistationen måste ha en aktiv webhook|klienten får ny data varje gång webhooken skickar en post till endpoint /commit|11/2 | AI|
+|2|17|Skicka data till klient med websockets vid webhook event|Att sockets skickar data testas med ett browser plugin|socket.io + en manuell push till repo i organisationen, organistationen måste ha en aktiv webhook|klienten får ny data varje gång webhooken skickar en post till endpoint /commit|3/3 | AI|
+|1|18|Github webhook skickar post till endpoint /commit när det pushas till ett repo i organisationen|en temporärt publicerad app med hjälp av ngrok|manuell push till aktuell organisation, console.log vid endpoint|data med information om pushen i realtid|25/2 | JS|
+
 
 ### Frontend
 | Kravnr | TestId | Testfall | Testmetod | Indata | Utfall | Godkänt datum |Testare|
