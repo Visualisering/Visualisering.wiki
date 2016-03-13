@@ -7,8 +7,8 @@
 ### Backend
 | Kravnr | TestId | Testfall | Testmetod |Indata | Utfall | Godkänt datum |Testare|
 |----|-----|------|----------------------|---------|-----------|--------|---------|
-|1|1|Endpoint JSON-fil med studentobjekt| |url|responskod 200, data i form av JSON| | |
-|1|2|Validera studentdata | |respons från ovanstående testfall|varje studentobjekt ska ha ett användarnamn och position| | |
+|1|1|Metoden ska returnera en stad om studenten finns|automatiserat, kör npm test |en existerande student, JSON-fil med studenter|en stad returneras| | |
+|1|2|Metoden ska returnera en default stad om studenten inte finns| automatiserat, kör npm test|en icke existerande student, JSON-fil med studenter|default stad returneras| | |
 |1|3|Endpoint Open Street maps | |url + position|responskod 200, data i form av JSON | |
 |1|4|Validera positionsdata| |respons från ovanstående testfall|data i form av latitud och longitud per studentobjekt| |
 |1|5|Endpoint Github commits| |url + studentens användarnamn|data i form av commits per användarnamn| |
