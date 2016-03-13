@@ -14,11 +14,11 @@
 |1|5|Getrequest mot github api ska returnera data från commits| automatiserat, kör npm test|url + reponamn + användarnamn , repon fördefinierade i repos.json|varje commit har timestamp, comitter, message, comitted files| 29/2, 9/3|JLC, JLC|
 |1|6|Getrequest mot github api ska returnera kod från specifik commit|automatiserat, kör npm test |url + filnamn|kod från ändrad fil i commit som en base64 sträng|9/3| JLC|
 |2|7|Skicka data till klient med websockets vit githubgetrequest|Att sockets skickar data testas med ett browser plugin|socket.io|klienten får ny data varje gång servern startas om eller vid ett shemalagt event|11/2 | AI|
-|2|17|Skicka data till klient med websockets vid webhook event|Att sockets skickar data testas med ett browser plugin|socket.io + en manuell push till repo i organisationen, organistationen måste ha en aktiv webhook|klienten får ny data varje gång webhooken skickar en post till endpoint /commit|3/3 | AI|
-|1|18|Github webhook skickar post till endpoint /commit när det pushas till ett repo i organisationen|en temporärt publicerad app med hjälp av ngrok, console.log vid endpoint|manuell push till aktuell organisation |data med information om pushen i realtid|25/2 | JS|
-|2|19|Redux statetree uppdateras vid en post från gihut webhook|console.log(action) i app.js|manuell push till aktuell organisation, aktiv webhook|data med information om pushen i realtid|2/3 | JS, AI, JLC|
-|2|20|Redux statetree uppdateras vid en get request till github|console.log(action) i app.js|starta om servern|2/3 | JS, AI, JLC|
-|2|21|Redux statetree innehåller upp till 100 senaste commits och är sorterade efter timestamp|console.log|starta om servern|4/3 |AI|
+|2|18|Skicka data till klient med websockets vid webhook event|Att sockets skickar data testas med ett browser plugin|socket.io + en manuell push till repo i organisationen, organistationen måste ha en aktiv webhook|klienten får ny data varje gång webhooken skickar en post till endpoint /commit|3/3 | AI|
+|1|19|Github webhook skickar post till endpoint /commit när det pushas till ett repo i organisationen|en temporärt publicerad app med hjälp av ngrok, console.log vid endpoint|manuell push till aktuell organisation |data med information om pushen i realtid|25/2 | JS|
+|2|20|Redux statetree uppdateras vid en post från gihut webhook|console.log(action) i app.js|manuell push till aktuell organisation, aktiv webhook|data med information om pushen i realtid|2/3 | JS, AI, JLC|
+|2|21|Redux statetree uppdateras vid en get request till github|console.log(action) i app.js|starta om servern|2/3 | JS, AI, JLC|
+|2|22|Redux statetree innehåller upp till 100 senaste commits och är sorterade efter timestamp|console.log|starta om servern|4/3 |AI|
 
 
 ### Frontend
@@ -30,8 +30,7 @@
 |4|13|Rendera position på jordglob|användartest|lat + long|jordgloben plottar ut positionerna på någorlunda rätt plats|4/2|RK|
 |4|14|Position blir svagare ju äldre commit är|användartest|timestamp|äldre commits är svagare än nyare|4/2 |RK|
 |5|15|Potentiellt skadlig kod oskadligörs| |commitkod|"escapad" kod som inte körs| | |
-| Funktionellt 4  |17|Applikationen ska kunna köras på en skärm under längre tid utan omstart. | | | | | |
-
+| funktionellt 4 | 17 |Applikationen ska kunna köras på en skärm under längre tid utan omstart.  | |Pass | 25/2 2016 | RK |
 
 
 
