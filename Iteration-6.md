@@ -33,3 +33,4 @@ Total tid lagd i projektet:
 |2|17|Skicka data till klient med websockets vid webhook event|Att sockets skickar data testas med ett browser plugin|socket.io + en manuell push till repo i organisationen, organistationen måste ha en aktiv webhook|klienten får ny data varje gång webhooken skickar en post till endpoint /commit|3/3 | AI|
 |2|19|Redux statetree uppdateras vid en post från gihut webhook|console.log(action) i app.js|manuell push till aktuell organisation, aktiv webhook|data med information om pushen i realtid|2/3 | JS, AI, JLC |
 |2|20|Redux statetree uppdateras vid en get request till github|console.log(action) i app.js|starta om servern|2/3 | JS, AI, JLC|
+|2|21|Redux statetree innehåller upp till 100 senaste commits och är sorterade efter timestamp|console.log|starta om servern|4/3 |AI|
