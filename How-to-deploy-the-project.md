@@ -24,4 +24,4 @@ $ npm install
 $ npm run build:production
 ```
 
-- Let a server host the minified, static files located inside ./build.
+- Let a server host the minified, static files located inside ./build. One easy way is to use github-pages.
