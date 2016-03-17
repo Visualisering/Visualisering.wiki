@@ -24,11 +24,11 @@
 | Kravnr | TestId | Testfall | Testmetod | Indata | Utfall | Godkänt datum |Testare|
 |----|-----|----------------------|-------|---------|-----------|--------|---------|
 |3|10|Ta emot data från servern|Kontrollera indata visuellt|Dynamisk|Data blir skickad| 17/3 |RK |
-|4|13|Rendera position på jordglob|användartest|lat + long|jordgloben plottar ut positionerna på någorlunda rätt plats|4/2|RK|
-|4|23|Commit rör sig mot jorden|användartest|timestamp|äldre commits är svagare än nyare|17/3 |RK|
-|4|14|Position blir svagare ju äldre commit är|användartest|timestamp|äldre commits är svagare än nyare|4/2 |RK|
+|4|13|Rendera position på jordglob|Visuell bekräftelse|lat + long|jordgloben plottar ut positionerna på någorlunda rätt plats|4/2|RK|
+|4|23|Commit rör sig mot jorden|Visuell bekräftelse|timestamp|äldre commits är svagare än nyare|17/3 |RK|
+|4|14|Position blir svagare ju äldre commit är|Visuell bekräftelse|timestamp|äldre commits är svagare än nyare|4/2 |RK|
 |5|15|Potentiellt skadlig kod oskadligörs| |commitkod|"escapad" kod som inte körs| | |
-| funktionellt 4 | 17 |Applikationen ska kunna köras på en skärm under längre tid utan omstart.  | |Snurrar 4h utan synliga problem | 25/2 2016 | RK |
+| funktionellt 4 | 17 |Applikationen ska kunna köras på en skärm under längre tid utan omstart. | Visuell bekräftelse | | Snurrar 4h utan synliga problem | 25/2 2016 | RK |
 
 
 
