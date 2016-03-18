@@ -33,6 +33,16 @@
 
 
 ### Övergripande
-| Kravnr | TestId | Testfall | Indata | Utfall | Godkänt datum |Testare|
-|----|-----|----------------------|---------|-----------|--------|---------|
-|6, Kvalitetskrav 2|16|Inga synliga reloads i kommunikation mellan klient och server|||| | |
+| Kravnr | TestId | Testfall | Testmetod | Indata | Utfall | Godkänt datum |Testare|
+|----|-----|----------------------| -----| ---------|-----------|--------|---------|
+|6, Kvalitetskrav 2|16|Inga synliga hickups i visualiseringarna när ny data hämtas| | ||| | |
+
+
+
+### Systemtester
+Vi har kontrollerat att indata vs utdata stämmer överens. Dvs flödet websockets och visualisering.
+Stresstester är utförda på backend. Inga problem att hämta 500 senaste commits i ett svep via getrequest till Github.
+Inga problem för servern att ta emot 10 webhook posts inom ett väldigt kort tidspann.
+Servern skickar ett 500 svar vid serverproblem. 
+Inget hakar upp sig vid problem med att nå Githubs eller Open street maps api. Antingen används default data eller den data som redan finns i statetree.
+
