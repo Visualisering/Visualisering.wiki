@@ -43,8 +43,8 @@
 
 | ID | Namn           | Grund för (id) | Status   | Beskrivning                                        | Testfall | Prio  | Förkrav(id) | Skrivet av        |   |
 |----|----------------|----------------|----------|----------------------------------------------------|----------|-------|-------------|-------------------|---|
-| 1  | API:användning | 2              | Påbörjad | Hämta data från API:er                             |   1-8    | Hög   |             | Sonny Kjellberg   |   |
-| 2  | Skicka data    | 3              | Påbörjad | Skicka data från server till klient                |     9    | Hög   | 1           | Johanna Szepanski |   |
+| 1  | API:användning | 2              | Påbörjad | Hämta data från API:er                             |   1-6, 19   | Hög   |             | Sonny Kjellberg   |   |
+| 2  | Skicka data    | 3              | Påbörjad | Skicka data från server till klient                |     7, 18, 20-22    | Hög   | 1           | Johanna Szepanski |   |
 | 3  | Hämta data     | 4, 5, 6        |          | Hämta data på klient från server                   |   10-11  | Hög   | 2           | Johanna Szepanski |   |
 | 4  | Jordglob       |                | Klar | Visualisera en jordglob och rendera positioner     |   13-14  | Medel | 3           | Robin Karlsson |   |
 | 5  | Kodbitar       |                |          | Visualisera kodbitar från commits                  |   12, 15 | Medel | 3           | Johanna Szepanski |   |
