@@ -1,3 +1,4 @@
+### General
 - [How to deploy](https://github.com/Visualisering/Visualisering/wiki/How-to-deploy-the-project)
 - [Suggestion on how to expand websocket redux connection](Suggestion-on-how-to-expand-websocket-redux-connection)
 
