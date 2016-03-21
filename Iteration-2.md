@@ -17,7 +17,7 @@
 - Skicka material till referentgrupp för Inception
 - Presentation Inception
 
-### Att göra vecka 5
+### Att göra iteration 2
 
 ### Sprint-backlog
 Vi använder oss av Github-issues och Waffle.io för sprintplanering. I varje issue finns ansvarig person och beräknad tid angiven. För att se denna iterations uppgifter finns en sammanställning av issues [här]  (https://github.com/issues?utf8=✓&q=is%3Aopen+is%3Aissue+user%3AVisualisering+milestone%3A%22Iteration+2%22).
