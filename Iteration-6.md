@@ -1,4 +1,4 @@
-# Iteration 6
+# Iteration 6, vecka 9
 ##Huvudmål för iterationen:
 Koppla dataflöde från github till websockets.
 Koppla websockets till frontend.
