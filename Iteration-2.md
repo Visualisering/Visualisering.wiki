@@ -20,9 +20,8 @@
 ### Att göra vecka 5
 
 ### Sprint-backlog
-Vi använder oss av Github-issues och Waffle.io för sprintplanering. Här finns en sammanställning av [issues](https://github.com/issues?utf8=✓&q=is%3Aopen+is%3Aissue+user%3AVisualisering+) och här finns KANBAN-boards för projektet: [backend](https://waffle.io/Visualisering/Visualisering-backend) och [frontend](https://waffle.io/Visualisering/Visualisering).
-### Tidsrapportering
-Tidsrapportera [här] (https://docs.google.com/spreadsheets/d/1xyYbHxqqhIzyLSaL2UUND38EUP5CPvu2KurOmY77YWQ/edit#gid=0)!
+Vi använder oss av Github-issues och Waffle.io för sprintplanering. I varje issue finns ansvarig person och beräknad tid angiven. För att titta på denna iterations uppgifter finns en sammanställning av [issues](https://github.com/issues?utf8=✓&q=is%3Aopen+is%3Aissue+user%3AVisualisering+) KANBAN-boards för projektet: [backend](https://waffle.io/Visualisering/Visualisering-backend) och [frontend](https://waffle.io/Visualisering/Visualisering).
+För detaljerad tidsåtgång under iterationen, se [tidsrapporteringen] (https://docs.google.com/spreadsheets/d/1xyYbHxqqhIzyLSaL2UUND38EUP5CPvu2KurOmY77YWQ/edit#gid=0).
 
 ### Tester iteration 2
 
