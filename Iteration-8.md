@@ -1,7 +1,12 @@
 #Iteration 8
 ##Huvudmål för iterationen
+- Finjustera vyer
+- Slutligt systemtest
+- Finjustera hämtning av data från githubs api
 
 ##Övriga viktiga uppgifter
+- Slutpresentation  
+- Påbörja slutrapport
 
 ##Sprint-backlog
 
