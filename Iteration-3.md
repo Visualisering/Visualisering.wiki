@@ -30,7 +30,6 @@ Tidsrapportera [här] (https://docs.google.com/spreadsheets/d/1xyYbHxqqhIzyLSaL2
 
 
 ### Uppföljning av iterationen
-- Antal issues avklarade: 
-- Följande issues flyttas fram:
+- Antal issues avklarade: 16
 - Total tid för iterationen:
 - Total tid lagd i projektet:
