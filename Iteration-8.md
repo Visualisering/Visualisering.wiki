@@ -21,9 +21,7 @@ Här finns en sammanställning av [issues](https://github.com/issues?utf8=✓&q=
 Tidsrapportera [här] (https://docs.google.com/spreadsheets/d/1xyYbHxqqhIzyLSaL2UUND38EUP5CPvu2KurOmY77YWQ/edit#gid=0)!
 
 ### Uppföljning av iterationen
-Antal issues avklarade: 
-
-Följande issues flyttas fram:
+Antal issues avklarade: 4
 
 Total tid för iterationen:
 
