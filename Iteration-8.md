@@ -1,4 +1,4 @@
-#Iteration 8
+#Iteration 8, vecka 11
 ##Huvudmål för iterationen
 - Finjustera vyer
 - Slutligt systemtest
