@@ -35,5 +35,8 @@ Tidsrapportera [här] (https://docs.google.com/spreadsheets/d/1xyYbHxqqhIzyLSaL2
 |4|Rendera position på jordglob|användartest|lat + long|jordgloben plottar ut positionerna på någorlunda rätt plats|4/2|RK|
 |4|Position blir svagare ju äldre commit är|användartest|timestamp|äldre commits är svagare än nyare|4/2 |RK|
 
-## Uppföljning iteration 2
-Total tid lagd i iterationen:
+### Uppföljning av iterationen
+- Antal issues avklarade: 
+- Följande issues flyttas fram:
+- Total tid för iterationen:
+- Total tid lagd i projektet:
