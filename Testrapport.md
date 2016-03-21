@@ -35,7 +35,7 @@
 ### Övergripande
 | Kravnr | TestId | Testfall | Testmetod | Indata | Utfall | Godkänt datum |Testare|
 |----|-----|----------------------| -----| ---------|-----------|--------|---------|
-|6, Kvalitetskrav 2|16|Inga synliga hickups i visualiseringarna när ny data hämtas| | ||| | |
+|6, Kvalitetskrav 2|16|Uppdatering av data kraschar inte visualiseringar|Besök hemsida med heroku dynos i viloläge, vänta på att klient vaknat, vänta på att server svarat med data.||Den nya datan börjar användas| 21/3| RK |
 
 
 
