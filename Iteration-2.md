@@ -36,6 +36,4 @@ Tidsrapportera [här] (https://docs.google.com/spreadsheets/d/1xyYbHxqqhIzyLSaL2
 |4|Position blir svagare ju äldre commit är|användartest|timestamp|äldre commits är svagare än nyare|4/2 |RK|
 
 ## Uppföljning iteration 2
-Antal uppgifter avklarade:
 Total tid lagd i iterationen:
-Viktiga uppgifter som skjuts till nästa iteration:
