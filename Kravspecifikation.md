@@ -47,8 +47,8 @@
 | 2  | Skicka data    | 3              | Klar | Skicka data från server till klient                |     7, 18, 20-22    | Hög   | 1           | Johanna Szepanski |   |
 | 3  | Hämta data     | 4, 5, 6        | Klar         | Hämta data på klient från server                   |   10-11  | Hög   | 2           | Johanna Szepanski |   |
 | 4  | Jordglob       |                | Klar | Visualisera en jordglob och rendera positioner     |   13-14  | Medel | 3           | Robin Karlsson |   |
-| 5  | Kodbitar       |                |          | Visualisera kodbitar från commits                  |   12, 15 | Medel | 3           | Johanna Szepanski |   |
-| 6  | Rendering      |                |          | Rendera data på klienten utan synbara omladdningar |     16   | Medel | 3           | Johanna Szepanski |   |
+| 5  | Kodbitar       |                |   Klar       | Visualisera kodbitar från commits                  |   12, 15 | Medel | 3           | Johanna Szepanski |   |
+| 6  | Rendering      |                | Klar         | Rendera data på klienten utan synbara omladdningar |     16   | Medel | 3           | Johanna Szepanski |   |
 
 **Förtydligande av kravlistan:**
 * Grund för - Kravet behöver vara färdigt för att följande krav ska kunna uppfyllas
