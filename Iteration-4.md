@@ -23,21 +23,8 @@ Här finns en sammanställning av [issues](https://github.com/issues?utf8=✓&q=
 Tidsrapportera [här] (https://docs.google.com/spreadsheets/d/1xyYbHxqqhIzyLSaL2UUND38EUP5CPvu2KurOmY77YWQ/edit#gid=0)!
 
 ### Uppföljning av iterationen
-Antal issues avklarade: 17
-
-Följande issues flyttas fram:
- 
-https://github.com/Visualisering/Visualisering-backend/issues/16
-
-https://github.com/Visualisering/Visualisering-frontend/issues/20
-
-https://github.com/Visualisering/Visualisering-frontend/issues/9
-
-https://github.com/Visualisering/Visualisering-backend/issues/24
-
-
-Total tid för iterationen: 83,25
-
+Antal issues avklarade: 18
+Total tid för iterationen: 
 Total tid lagd i projektet:
 
 | Kravnr | Testfall | Testmetod |Indata | Utfall | Godkänt datum |Testare|
