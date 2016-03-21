@@ -1,4 +1,4 @@
-# Iteration 7
+# Iteration 7, vecka 10
 ##Huvudmål för iterationen
 - Fortsätta jobba med vyer.  
 - Hämta data från github via get-requests som komplement till webhooks
