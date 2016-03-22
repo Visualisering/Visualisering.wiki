@@ -26,8 +26,8 @@
 Tidsrapportera [här] (https://docs.google.com/spreadsheets/d/1xyYbHxqqhIzyLSaL2UUND38EUP5CPvu2KurOmY77YWQ/edit#gid=0)!
 
 ### Uppföljning av iterationen
-- Total tid för iterationen: 64,25h
-- Total tid lagd i projektet: 64,25h
+- Total tid för iterationen: 66,25h
+- Total tid lagd i projektet: 130,5h(inkl uppstart)
 
 ### Tester
 Under denna iteration testas olika ramverk och tekniker.
