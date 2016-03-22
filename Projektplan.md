@@ -39,10 +39,10 @@ Projektmedarbetare resurser, totalt 1080 timmar fördelat på 6 faser:
 | Projektfas | Resurser |Använd tid|
 |-----------|----|------|
 |Uppstart |120 h |49,8 h|
-|Inception |240 h |93,75 h|
-|Elaboration |240 h ||
-|Construction |360 h ||
-|Transition |120 h ||
+|Inception |240 h |115 h|
+|Elaboration |240 h |190 h|
+|Construction |360 h |422,5|
+|Transition |120 h |122,5|
 |Avslut |120 h ||
 
 Verktyg:   
