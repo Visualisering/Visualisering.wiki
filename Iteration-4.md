@@ -17,8 +17,8 @@ Det finns också KANBAN-boards för projektet: [backend](https://waffle.io/Visua
 
 ### Uppföljning av iterationen
 Antal issues avklarade: 18
-Total tid för iterationen: 
-Total tid lagd i projektet:
+Total tid för iterationen: 109,5h
+Total tid lagd i projektet: 371,25h
 
 | Kravnr | Testfall | Testmetod |Indata | Utfall | Godkänt datum |Testare|
 |----|----------------------|---|---------|-----------|--------|---------|
@@ -28,5 +28,4 @@ Total tid lagd i projektet:
 |1|6 Validera Commit objekt|enhetstest|En User, timestamp, code |Error: saknar organtisation|17/2|JS |
 |1|6 Validera Commit objekt|enhetstest|En User, timestamp, organisation|Error: saknar code|17/2|JS |
 |1|6 Validera Commit objekt|enhetstest|En User av typen string|Error: User ska vara av typen objekt|17/2|JS |
-
 
