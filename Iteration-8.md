@@ -16,6 +16,6 @@ Det finns också KANBAN-boards för projektet: [backend](https://waffle.io/Visua
 ### Uppföljning av iterationen
 Antal issues avklarade: 4
 
-Total tid för iterationen:
+Total tid för iterationen: 123,5h
 
-Total tid lagd i projektet:
+Total tid lagd i projektet: 973,25h (inkl avslutsveckan)
