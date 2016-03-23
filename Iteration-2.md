@@ -24,6 +24,10 @@ Vi använder oss av Github-issues och Waffle.io för sprintplanering. I varje is
 
 Det finns också KANBAN-boards för projektet: [backend](https://waffle.io/Visualisering/Visualisering-backend), [frontend](https://waffle.io/Visualisering/Visualisering-frontend) och [övergripande uppgifter](https://waffle.io/Visualisering/Visualisering). För detaljerad tidsåtgång under iterationen, se [tidsrapporteringen](https://docs.google.com/spreadsheets/d/1xyYbHxqqhIzyLSaL2UUND38EUP5CPvu2KurOmY77YWQ/edit#gid=0).
 
+## Uppföljning av iterationen
+- Antal issues avklarade: 
+- Total tid för iterationen: 48,75h
+- Total tid lagd i projektet: 179,25h
 
 ### Tester iteration 2
 
@@ -35,8 +39,3 @@ Det finns också KANBAN-boards för projektet: [backend](https://waffle.io/Visua
 |1|Validera positionsdata||enhetstestrespons från ovanstående testfall|data i form av latitud och longitud per studentobjekt|4/2|AI|
 |4|Rendera position på jordglob|användartest|lat + long|jordgloben plottar ut positionerna på någorlunda rätt plats|4/2|RK|
 |4|Position blir svagare ju äldre commit är|användartest|timestamp|äldre commits är svagare än nyare|4/2 |RK|
-
-### Uppföljning av iterationen
-- Antal issues avklarade: 
-- Total tid för iterationen: 48,75h
-- Total tid lagd i projektet: 179,25h
