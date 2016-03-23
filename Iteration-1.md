@@ -22,9 +22,6 @@
 |5|Dokumentation - uppdatera risklista|||Risklistan har gåtts igenom och eventuella nya risker har lagts till|Mattias och Robin||
 |7| Dokumentation - tidsrapportering|||Alla har tidsrapporterat sin tid för veckan|Alla tidsrappoarterar, Anna summerar och kollar upp||
 
-### Tidsrapportering
-Tidsrapportera [här] (https://docs.google.com/spreadsheets/d/1xyYbHxqqhIzyLSaL2UUND38EUP5CPvu2KurOmY77YWQ/edit#gid=0)!
-
 ### Uppföljning av iterationen
 - Total tid för iterationen: 66,25h
 - Total tid lagd i projektet: 130,5h(inkl uppstart)
