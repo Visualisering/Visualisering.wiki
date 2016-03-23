@@ -10,12 +10,12 @@ Vi använder oss av Github-issues och Waffle.io för sprintplanering. I varje is
 
 Det finns också KANBAN-boards för projektet: [backend](https://waffle.io/Visualisering/Visualisering-backend), [frontend](https://waffle.io/Visualisering/Visualisering-frontend) och [övergripande uppgifter](https://waffle.io/Visualisering/Visualisering). För detaljerad tidsåtgång under iterationen, se [tidsrapporteringen](https://docs.google.com/spreadsheets/d/1xyYbHxqqhIzyLSaL2UUND38EUP5CPvu2KurOmY77YWQ/edit#gid=0).
 
-### Uppföljning av iterationen
-Antal issues avklarade: 11
+## Uppföljning av iterationen
+- Antal issues avklarade: 11
+- Total tid för iterationen: 169,5h
+- Total tid lagd i projektet: 666,75h
 
-Total tid för iterationen: 169,5h
-
-Total tid lagd i projektet: 666,75h
+### Tester utförda under iterationen
 
 | Kravnr | Testfall | Testmetod | Indata | Utfall | Godkänt datum |Testare|
 |----|----------------------|---|---------|-----------|--------|---------|
