@@ -1,5 +1,7 @@
 ## Welcome to the Visualisering wiki!
 
+### [Slutleverans] (https://github.com/Visualisering/Visualisering/wiki/Slutleverans)
+
 ### [Vision] (https://github.com/Visualisering/Visualisering/wiki/Vision)
 
 ###[Projektplan](https://github.com/Visualisering/Visualisering/wiki/Projektplan)
